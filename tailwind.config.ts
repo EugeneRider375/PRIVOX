@@ -20,8 +20,8 @@ const config: Config = {
         },
       },
       fontFamily: {
-        sans: ['Inter', 'system-ui', 'sans-serif'],
-        mono: ['JetBrains Mono', 'Fira Code', 'monospace'],
+        sans: ['var(--font-inter)', 'system-ui', 'sans-serif'],
+        mono: ['var(--font-mono)', 'monospace'],
       },
       backgroundImage: {
         'grid-pattern': `
@@ -58,6 +58,7 @@ const config: Config = {
           '0%': { transform: 'translateY(-100%)' },
           '100%': { transform: 'translateY(100vh)' },
         },
+        dash: { to: { strokeDashoffset: '-14' } },
         dataFlow: {
           '0%': { opacity: '0', transform: 'translateX(-10px)' },
           '50%': { opacity: '1' },

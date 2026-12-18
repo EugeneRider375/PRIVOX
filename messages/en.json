@@ -1,245 +1,991 @@
 {
+  "meta": {
+    "home": {
+      "title": "PRIVOX — Professional communication and operational control",
+      "description": "PRIVOX brings voice communication, dispatch, patrol control and IoT monitoring together in a single platform for radios, smartphones and the web."
+    },
+    "communication": {
+      "title": "PRIVOX Communication — professional push-to-talk",
+      "description": "Group push-to-talk and personal calls on radios, smartphones and the web. SOS and GPS. Fall detection on compatible Android devices."
+    },
+    "dispatch": {
+      "title": "PRIVOX Dispatch — map, alarms, tasks and reports",
+      "description": "One console for people, positions, voice groups, alarms, tasks, equipment settings and reports."
+    },
+    "patrol": {
+      "title": "PRIVOX Guard Patrol — NFC and QR patrol control",
+      "description": "Checkpoints with NFC and QR, routes, visit history and reports for security teams."
+    },
+    "iot": {
+      "title": "PRIVOX IoT — LoRaWAN sensors and alerts",
+      "description": "Temperature, humidity and motion sensors over LoRaWAN with thresholds; alarms in the dispatcher console and notifications on phones."
+    },
+    "solutions": {
+      "title": "PRIVOX solutions by industry",
+      "description": "How voice, dispatch, patrol control and sensors work together in security, buildings, hotels, logistics, industry and remote sites."
+    },
+    "devices": {
+      "title": "PRIVOX compatible equipment",
+      "description": "Radios, smartphones, NFC tags, LoRaWAN gateways and sensors tested with PRIVOX."
+    },
+    "contact": {
+      "title": "Contact PRIVOX",
+      "description": "Tell us about your project, ask a question or propose a collaboration."
+    },
+    "privacy": {
+      "title": "Privacy — PRIVOX",
+      "description": "How messages sent through the PRIVOX contact form are handled."
+    }
+  },
   "nav": {
     "platform": "Platform",
     "communication": "Communication",
-    "monitoring": "Monitoring",
-    "lorawan": "LoRaWAN",
-    "features": "Features",
-    "useCases": "Use Cases",
-    "pilots": "Projects",
-    "technology": "Technology",
+    "dispatch": "Dispatch",
+    "patrol": "Guard Patrol",
+    "iot": "IoT",
+    "solutions": "Solutions",
+    "devices": "Equipment",
     "contact": "Contact",
-    "requestDemo": "Request Demo",
+    "contactUs": "Contact us",
     "liveDemo": "Live demo",
-    "openApp": "Open app"
+    "openApp": "Open app",
+    "menu": "Menu",
+    "language": "Language",
+    "home": "PRIVOX home",
+    "main": "Main"
   },
-  "hero": {
-    "badge": "Operational Platform",
-    "title": "PRIVOX",
-    "subtitle": "Unified Voice, Sensor & Dispatch Platform",
-    "description": "Real-time voice communication, GPS tracking, smart sensors and operational alerts — all connected in one intelligent platform.",
-    "exploreBtn": "Explore Platform",
-    "demoBtn": "Request Demo",
-    "floatAlert": "Water Alert Detected",
-    "floatAlertSub": "Garage Sensor — Zone A",
-    "floatAlertTime": "Just now",
-    "floatGps": "Unit 7 — Active",
-    "floatGpsSub": "47 km/h · GPS Online",
-    "floatVoice": "PTT Group Online",
-    "floatVoiceSub": "Security Team · 4 units",
-    "floatLora": "LoRaWAN Event",
-    "floatLoraSub": "Parking B · Sensor Active",
-    "statsNodes": "Active Nodes",
-    "statsAlerts": "Alerts/Day",
-    "statsUptime": "Uptime"
+  "status": {
+    "available": "Available",
+    "firstRelease": "First release",
+    "testing": "In testing",
+    "planned": "Planned",
+    "tested": "Tested",
+    "partial": "Partly verified"
   },
-  "howItWorks": {
-    "badge": "Architecture",
-    "title": "How PRIVOX Works",
-    "subtitle": "A three-layer operational architecture connecting field devices to command teams in real time.",
-    "layer1": "Sensors & Devices",
-    "layer1sub": "Field-deployed sensors, GPS units, and communication hardware",
-    "core": "PRIVOX CORE",
-    "coreDesc": "Event Processing · Intelligent Dispatch · Real-Time Alerts",
-    "layer3": "Teams & Dashboards",
-    "layer3sub": "Radios, mobile apps and command dispatch stations",
-    "step1Title": "Sensors Detect Events",
-    "step1Desc": "Water leaks, intrusion, environmental changes, parking occupancy and operational incidents are captured instantly.",
-    "step2Title": "PRIVOX Analyzes the Situation",
-    "step2Desc": "The platform processes real-time events and routes operational alerts intelligently to the right teams.",
-    "step3Title": "Teams Respond Instantly",
-    "step3Desc": "Voice communication, GPS dispatching and operational coordination happen in real time — no delays."
+  "common": {
+    "learnMore": "Learn more",
+    "faqTitle": "Questions and answers",
+    "specsTitle": "At a glance",
+    "roadmapTitle": "What is available and what is coming",
+    "statusLegend": "We show the real state of each capability.",
+    "shotNote": "Interface screenshot, test data.",
+    "ctaProject": "Discuss your project",
+    "illustrationNote": "Concept illustration. Screens show the real PRIVOX interface (test data).",
+    "inProductTitle": "In the product",
+    "inProductNote": "These are screenshots of the real PRIVOX interface with test data.",
+    "illustrationOnly": "Concept illustration, not a photograph of a specific device model."
   },
-  "platformPillars": {
-    "badge": "Platform Architecture",
-    "title": "Three Layers. One Operational Platform.",
-    "subtitle": "PRIVOX connects communication, monitoring and long-range sensor networks into one unified operational environment.",
-    "commTitle": "PRIVOX Communication",
-    "commDesc": "Private LTE/Wi-Fi Push-To-Talk communication for teams, operators and field units.",
-    "commPoint1": "Android PoC radio support",
-    "commPoint2": "Voice groups & channels",
-    "commPoint3": "GPS location sharing",
-    "commPoint4": "Dispatch coordination",
-    "commPoint5": "Emergency voice alerts",
-    "commDiag1": "PoC Radio",
-    "commDiag2": "PRIVOX",
-    "commDiag3": "Dispatch",
-    "monTitle": "PRIVOX Monitoring",
-    "monDesc": "Sensor-based monitoring for buildings, garages, refrigeration, climate and security environments.",
-    "monPoint1": "Temperature & humidity",
-    "monPoint2": "Water leak detection",
-    "monPoint3": "Movement & door events",
-    "monPoint4": "Live operational dashboard",
-    "monPoint5": "Automated alert routing",
-    "monDiag1": "Sensors",
-    "monDiag2": "PRIVOX",
-    "monDiag3": "Alerts",
-    "loraTitle": "PRIVOX LoRaWAN",
-    "loraDesc": "Long-range low-power sensor connectivity for remote sites, parking, farms and infrastructure.",
-    "loraPoint1": "Autonomous battery sensors",
-    "loraPoint2": "Long-range connectivity",
-    "loraPoint3": "Gateway integration",
-    "loraPoint4": "MQTT event routing",
-    "loraPoint5": "Remote operational monitoring",
-    "loraDiag1": "LoRa Sensor",
-    "loraDiag2": "Gateway",
-    "loraDiag3": "PRIVOX",
-    "learnMore": "Learn More"
+  "home": {
+    "hero": {
+      "badge": "PRIVOX platform",
+      "title": "Professional communication and operational control",
+      "subtitle": "PRIVOX brings voice communication, dispatch, patrol control and IoT monitoring together in a single platform.",
+      "ctaProject": "Discuss your project",
+      "ctaDemo": "Open live demo",
+      "ctaExplore": "Explore the platform"
+    },
+    "eco": {
+      "dispatcher": "PRIVOX Dispatch",
+      "radio": "Radios",
+      "phone": "Smartphones",
+      "nfc": "NFC / QR",
+      "iot": "IoT sensors",
+      "gateway": "Analog radio gateway"
+    },
+    "modules": {
+      "badge": "One platform, four modules",
+      "title": "Everything your teams and your site need",
+      "lead": "The dispatcher sees the team on the map, contacts an employee by radio or smartphone, assigns a task and follows its completion in one window."
+    },
+    "capabilities": {
+      "badge": "Capabilities",
+      "title": "From the first call to the final report",
+      "items": [
+        {
+          "t": "Group push-to-talk",
+          "d": "One press of the PTT key and the whole group hears you, on radios, phones and the web."
+        },
+        {
+          "t": "Personal calls",
+          "d": "Call a colleague directly, or speak privately with the dispatcher."
+        },
+        {
+          "t": "SOS and Man Down",
+          "d": "An SOS alarm reaches the dispatcher console; fall detection (Man Down) raises one automatically on compatible Android devices."
+        },
+        {
+          "t": "GPS and map",
+          "d": "See where people are and check them in on arrival."
+        },
+        {
+          "t": "Messages",
+          "d": "Group and personal text, photos and voice messages."
+        },
+        {
+          "t": "Tasks and routes",
+          "d": "Give tasks, deliveries and multi-stop routes, and follow them to completion."
+        },
+        {
+          "t": "Reports",
+          "d": "Call and PTT logs, patrol history and a weekly report for the owner."
+        },
+        {
+          "t": "Equipment management",
+          "d": "Set up users, groups and the functions of every radio from one console."
+        },
+        {
+          "t": "Analog radios via the gateway",
+          "d": "Connecting existing analog radios through the PRIVOX gateway is in testing. We check your radio model for a pilot."
+        }
+      ]
+    },
+    "showcase": [
+      {
+        "badge": "Communication",
+        "t": "Voice on every device",
+        "d": "A physical PTT button on a professional radio, the same group on a smartphone and on the web. Everyone stays in the same conversation, whatever device they carry.",
+        "p": [
+          "Group and personal calls",
+          "Incoming calls on locked phones",
+          "SOS, fall detection and GPS"
+        ],
+        "href": "communication"
+      },
+      {
+        "badge": "Dispatch",
+        "t": "The whole site on one map",
+        "d": "People, checkpoints and sensors appear together. The dispatcher hears the groups, receives alarms and gives tasks without switching tools.",
+        "p": [
+          "Live positions with age indication",
+          "Alarms and incidents in one place",
+          "Reports and activity history"
+        ],
+        "href": "dispatch"
+      },
+      {
+        "badge": "Tasks",
+        "t": "Tasks delivered to the field",
+        "d": "A task, delivery or multi-stop route arrives on the worker’s radio or phone with the steps, navigation and a clear way to confirm each one.",
+        "p": [
+          "Acceptance deadlines and reminders",
+          "Navigation to each stop",
+          "Progress visible to the dispatcher"
+        ],
+        "href": "dispatch"
+      },
+      {
+        "badge": "Guard Patrol",
+        "t": "Patrol control with a record of visits",
+        "d": "NFC tags and QR codes at every point, routes in a set order and a record of who marked each point and when.",
+        "p": [
+          "NFC and QR checkpoints",
+          "Routes and live progress",
+          "Visit history and reports"
+        ],
+        "href": "guard-patrol"
+      }
+    ],
+    "flow": {
+      "badge": "How it works",
+      "title": "From the field to the dispatcher and back",
+      "nodes": [
+        {
+          "t": "In the field",
+          "d": "Radios, phones, NFC and QR points, GPS and LoRaWAN sensors."
+        },
+        {
+          "t": "PRIVOX platform",
+          "d": "Groups, rules, thresholds, routes and history."
+        },
+        {
+          "t": "Your people",
+          "d": "Dispatchers and teams on console, radio and phone."
+        }
+      ]
+    },
+    "solutions": {
+      "badge": "Solutions",
+      "title": "Built for round-the-clock operations",
+      "lead": "Security, buildings, hotels, logistics, industry, parking, cold rooms, farms and remote sites.",
+      "cta": "All solutions"
+    },
+    "faq": {
+      "title": "Questions and answers",
+      "items": [
+        {
+          "q": "Which equipment does PRIVOX work with?",
+          "a": "Android PoC radios such as the Inrico T320, Eevin ET398 and Telox TE320, Android phones, iPhone and any computer browser. LoRaWAN sensors and NFC tags are supported too. See the equipment page for details."
+        },
+        {
+          "q": "Does it need an internet connection?",
+          "a": "Yes. Voice, positions and alarms travel over Wi-Fi or mobile data (4G/LTE). Operation without any network is not supported."
+        },
+        {
+          "q": "Can we keep our existing analog radios?",
+          "a": "The PRIVOX gateway is designed to connect an analog radio to a PRIVOX group and is in testing. For a pilot we check your radio model."
+        },
+        {
+          "q": "Does NFC reading work on all radios?",
+          "a": "NFC reading is verified on the Telox TE320 and Eevin ET398; behaviour with the screen off depends on the device settings. Other models need to be tested first."
+        },
+        {
+          "q": "Can PRIVOX run on our own server?",
+          "a": "It can be installed on a server you control. Push notifications to phones still use Apple and Google services."
+        },
+        {
+          "q": "How do we start?",
+          "a": "Tell us about your site and your team. We will suggest a demonstration and, if it fits, a pilot project."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Tell us about your project",
+      "text": "Describe your site, your team and what you need to control. We will get back to you with the next step.",
+      "btn": "Discuss your project"
+    }
   },
-  "systemLayers": {
-    "badge": "How It Connects",
-    "title": "Inside the Platform",
-    "subtitle": "Every layer is engineered to work independently and together — giving operators full situational awareness.",
-    "commTitle": "Communication Layer",
-    "commText": "PRIVOX connects field teams through LTE and Wi-Fi Push-To-Talk radios. Operators communicate instantly, coordinate groups and receive urgent voice alerts directly from the platform.",
-    "commLabel1": "PoC Radios",
-    "commLabel2": "PRIVOX Core",
-    "commLabel3": "Dispatch",
-    "commStatus": "Voice · GPS · Dispatch",
-    "monTitle": "Monitoring Layer",
-    "monText": "Sensors detect real-world events — water leaks, temperature changes, movement, equipment status. PRIVOX turns these events into actionable operational alerts delivered to the right teams.",
-    "monLabel1": "Sensors",
-    "monLabel2": "PRIVOX Core",
-    "monLabel3": "Alerts & Dashboard",
-    "monStatus": "Sensors · Alerts · Analytics",
-    "loraTitle": "LoRaWAN Layer",
-    "loraText": "LoRaWAN devices connect remote low-power sensors over long distances — ideal for parking, agriculture, garages, warehouses and infrastructure across large areas.",
-    "loraLabel1": "LoRaWAN Sensors",
-    "loraLabel2": "Gateway",
-    "loraLabel3": "PRIVOX Core",
-    "loraLabel4": "Operators",
-    "loraStatus": "Long-Range · Low-Power · Autonomous"
+  "modules": {
+    "communication": {
+      "name": "Communication",
+      "tag": "Voice communication",
+      "short": "Group and personal calls on radios, smartphones and the web.",
+      "points": [
+        "Group push-to-talk and personal calls",
+        "Radios, Android, iPhone and web",
+        "SOS and GPS; fall detection on Android"
+      ],
+      "title": "PRIVOX Communication",
+      "lead": "Clear voice between everyone on the site: guards, technicians, drivers and managers. One press to speak to a whole group, one call to reach a single person.",
+      "features": [
+        {
+          "t": "Group push-to-talk",
+          "d": "One press of the PTT key and the whole group hears you. People can belong to several groups and switch between them."
+        },
+        {
+          "t": "Personal calls",
+          "d": "Call a colleague directly, or speak privately with the dispatcher when a matter is urgent."
+        },
+        {
+          "t": "Calls on locked phones",
+          "d": "Urgent calls ring on a locked Android phone or iPhone like an ordinary phone call, so a manager can reach a whole group quickly."
+        },
+        {
+          "t": "SOS and Man Down",
+          "d": "An SOS alarm goes to the dispatcher console from the app or, on supported radios, from the menu. On compatible Android devices fall detection (Man Down) raises the alarm automatically."
+        },
+        {
+          "t": "Positions and check-in",
+          "d": "GPS positions on the map and an “I have arrived” check-in help coordinate people in the field."
+        },
+        {
+          "t": "Messages",
+          "d": "Group and personal text, photos and voice messages in the same app."
+        },
+        {
+          "t": "Analog radios via the gateway",
+          "d": "The PRIVOX gateway is designed to join an ordinary analog radio to a PRIVOX group. It is in testing; we check your radio model for a pilot."
+        },
+        {
+          "t": "Managed centrally",
+          "d": "The administrator sets up users, groups, roles, access periods and the functions of each radio, and issues login codes and QR invitations."
+        }
+      ],
+      "diagram": {
+        "title": "Analog radios in the same group",
+        "lead": "The PRIVOX gateway, now in testing, links an analog radio to one PRIVOX group alongside smartphones and PoC radios.",
+        "nodes": [
+          {
+            "t": "Analog radio",
+            "d": "An existing radio; compatibility is checked per model."
+          },
+          {
+            "t": "PRIVOX gateway",
+            "d": "Interfaces the radio’s audio and PTT line with the PRIVOX platform."
+          },
+          {
+            "t": "PRIVOX group",
+            "d": "Phones, PoC radios, web and dispatcher hear and answer."
+          }
+        ]
+      },
+      "spec": [
+        {
+          "k": "Devices",
+          "v": "Android PoC radios, Android phones, iPhone, web"
+        },
+        {
+          "k": "Network",
+          "v": "Wi-Fi and 4G/LTE"
+        },
+        {
+          "k": "Calls",
+          "v": "Group push-to-talk and personal calls"
+        },
+        {
+          "k": "Alarms",
+          "v": "SOS; fall detection on compatible Android devices"
+        },
+        {
+          "k": "Analog radios",
+          "v": "Through the PRIVOX gateway"
+        },
+        {
+          "k": "Installation",
+          "v": "PRIVOX server or your own server"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Does voice work without internet?",
+          "a": "Voice runs over Wi-Fi or mobile data (4G/LTE). Operation without any network is not supported."
+        },
+        {
+          "q": "Which radios and phones are supported?",
+          "a": "Android PoC radios such as the Inrico T320, Eevin ET398 and Telox TE320, Android phones, iPhone and any computer browser. See the equipment page."
+        },
+        {
+          "q": "Do incoming calls work on a locked phone?",
+          "a": "Yes. On Android and iPhone an urgent call rings like a normal phone call, even when the phone is locked. Behaviour depends on the phone model and system settings."
+        },
+        {
+          "q": "Are SOS and Man Down available on every device?",
+          "a": "SOS works on radios, phones and the web; how it is triggered depends on the device (on the Telox TE320, through the menu). Man Down is automatic fall detection on compatible Android devices; it is not offered on iPhone."
+        },
+        {
+          "q": "Can we keep our analog radios?",
+          "a": "The PRIVOX gateway is designed for this and is in testing. For a pilot we check your radio model and the connection."
+        }
+      ]
+    },
+    "dispatch": {
+      "name": "Dispatch",
+      "tag": "Operational control",
+      "short": "One map and one console for people, alarms, tasks and reports.",
+      "points": [
+        "Live map of people and devices",
+        "Alarms, incidents and tasks",
+        "History and reports"
+      ],
+      "title": "PRIVOX Dispatch",
+      "lead": "Everything the dispatcher needs in one window: where people are, who is talking, what has happened and what needs doing.",
+      "features": [
+        {
+          "t": "Live map",
+          "d": "Staff, radios, checkpoints and sensors on one map, with the age of every position visible at a glance."
+        },
+        {
+          "t": "Voice groups",
+          "d": "Listen to the selected group and speak privately with any user."
+        },
+        {
+          "t": "Alarms and incidents",
+          "d": "SOS, Man Down, sensor alarms and calls to the dispatcher arrive in one place to be acknowledged and closed."
+        },
+        {
+          "t": "Tasks and routes",
+          "d": "Assign simple tasks, deliveries and multi-stop routes. Staff accept, follow the steps and confirm; late acceptance raises a reminder."
+        },
+        {
+          "t": "Reports and history",
+          "d": "The dispatcher has the call and PTT log and reports; the administrator also has the log of administrator actions. The owner can open a weekly report."
+        },
+        {
+          "t": "Equipment control",
+          "d": "Choose which functions each radio or phone has (radio, chat, tasks, rounds, sensors, fall detection) and issue access from the same console."
+        },
+        {
+          "t": "Roles and organisations",
+          "d": "Administrators, dispatchers limited to their groups, and separate organisations inside one system."
+        },
+        {
+          "t": "Invitations",
+          "d": "Invite people with a QR card or link, with access that expires when you decide."
+        }
+      ],
+      "diagram": {
+        "title": "One view of the whole operation",
+        "lead": "Everything that happens in the field reaches one console.",
+        "nodes": [
+          {
+            "t": "People and devices",
+            "d": "Positions, voice, alarms and check-ins."
+          },
+          {
+            "t": "PRIVOX",
+            "d": "Groups, rules, incidents and history."
+          },
+          {
+            "t": "Dispatcher console",
+            "d": "Map, tasks, reports and control."
+          }
+        ]
+      },
+      "spec": [
+        {
+          "k": "Console",
+          "v": "Any modern web browser"
+        },
+        {
+          "k": "Map",
+          "v": "People, checkpoints and sensors"
+        },
+        {
+          "k": "Roles",
+          "v": "Administrator, dispatcher, user"
+        },
+        {
+          "k": "Tasks",
+          "v": "Simple, delivery, call, multi-stop route"
+        },
+        {
+          "k": "Reports",
+          "v": "Weekly report (owner), call log, action log (administrator)"
+        },
+        {
+          "k": "Access",
+          "v": "QR invitation, login code, expiry date"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can several dispatchers work at once?",
+          "a": "Yes. A dispatcher can be limited to selected groups."
+        },
+        {
+          "q": "Who receives sensor alarms?",
+          "a": "Currently all dispatchers of the organisation. Routing by dispatcher groups is on the roadmap."
+        },
+        {
+          "q": "Where is the data kept?",
+          "a": "On the PRIVOX server. Installation on your own server is possible; ask us."
+        },
+        {
+          "q": "Can we see past events?",
+          "a": "Yes. Call and PTT logs, patrol visits, tasks and administrator actions can be reviewed. Messages and position history are kept for a limited period (30 days). Sensor history is planned."
+        }
+      ]
+    },
+    "patrol": {
+      "name": "Guard Patrol",
+      "tag": "Patrol control",
+      "short": "NFC and QR checkpoints, routes and a record of every visit.",
+      "points": [
+        "NFC and QR checkpoints",
+        "Routes in a set order",
+        "Visit history and map"
+      ],
+      "title": "PRIVOX Guard Patrol",
+      "lead": "Follow the progress of a round and check who marked each point and when. For every scan the way it was marked (NFC or QR) is shown. We recommend starting with a pilot at your site.",
+      "features": [
+        {
+          "t": "NFC tags and QR codes",
+          "d": "Mark each point with a printed QR code, an NFC tag or both. The dispatcher links a tag to a point from the console."
+        },
+        {
+          "t": "Routes",
+          "d": "Build a route as an ordered list of points and start it for a person. Each visit is registered for the next point of the route."
+        },
+        {
+          "t": "Clear result on the radio",
+          "d": "The radio shows a green screen with the name of the point, or a red one with the reason, and plays distinct sounds."
+        },
+        {
+          "t": "NFC reading and the screen",
+          "d": "NFC reading is verified on the Telox TE320 and Eevin ET398. Behaviour with the screen off depends on the device settings."
+        },
+        {
+          "t": "Checkpoints on the map",
+          "d": "Points appear on the dispatcher map next to people and sensors."
+        },
+        {
+          "t": "History and reports",
+          "d": "Every visit is kept with time, person and, for scans, the method (NFC or QR), with round progress and weekly reports."
+        }
+      ],
+      "diagram": {
+        "title": "A patrol, from planning to report",
+        "lead": "",
+        "nodes": [
+          {
+            "t": "Prepare",
+            "d": "The dispatcher creates points, sticks tags or QR codes on site and builds a route."
+          },
+          {
+            "t": "Start",
+            "d": "The route is assigned to a guard and appears in their tasks."
+          },
+          {
+            "t": "Walk the round",
+            "d": "At each point the guard touches the tag with the radio or scans the code. Green means done."
+          },
+          {
+            "t": "Follow and report",
+            "d": "The dispatcher sees progress live; the history keeps every visit."
+          }
+        ]
+      },
+      "spec": [
+        {
+          "k": "Points",
+          "v": "NFC tag, QR code or both"
+        },
+        {
+          "k": "NFC radios",
+          "v": "Telox TE320, Eevin ET398"
+        },
+        {
+          "k": "Phones",
+          "v": "QR code or link"
+        },
+        {
+          "k": "Routes",
+          "v": "Ordered points, assigned to a person"
+        },
+        {
+          "k": "Record",
+          "v": "Time, person, source"
+        },
+        {
+          "k": "Network",
+          "v": "Online"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Which devices read NFC tags?",
+          "a": "NFC reading is verified on the Telox TE320 and Eevin ET398; behaviour with the screen off depends on the device settings. Other models are tested first. On iPhone a point is confirmed with a QR code or a link."
+        },
+        {
+          "q": "Does a patrol work without a connection?",
+          "a": "No. Visits are registered online."
+        },
+        {
+          "q": "Can an NFC tag be copied?",
+          "a": "Standard NFC tags can be copied by someone who knows how, and PRIVOX does not claim protection against cloning. Each visit is recorded with time, person and source, and routes follow the order you set."
+        },
+        {
+          "q": "Do we need special tags?",
+          "a": "No. Standard NFC tags such as NTAG215 work, and QR codes are printed from the console."
+        },
+        {
+          "q": "Is Guard Patrol ready for real sites?",
+          "a": "It is in its first release and has been verified on a test stand. We recommend starting with a pilot at your site."
+        }
+      ]
+    },
+    "iot": {
+      "name": "IoT",
+      "tag": "Sensors and alerts · pilot",
+      "short": "LoRaWAN sensors with thresholds, a map view and alarms in the dispatcher console.",
+      "points": [
+        "Temperature, humidity and motion",
+        "Thresholds and alerts",
+        "Sensors on the map"
+      ],
+      "title": "PRIVOX IoT",
+      "lead": "When a reading leaves its threshold, dispatchers see an alarm in the console. Notifications are verified on iPhone and Android.",
+      "features": [
+        {
+          "t": "Temperature and humidity",
+          "d": "Cold rooms, server rooms, storage and technical spaces, with thresholds for each sensor."
+        },
+        {
+          "t": "Motion detection",
+          "d": "Detect movement where there should be none."
+        },
+        {
+          "t": "Alarms and notifications",
+          "d": "An alarm opens an incident in the console and is sent to iPhone and Android. It can be acknowledged and closes by itself when values return to normal."
+        },
+        {
+          "t": "Sensors on the map",
+          "d": "Each sensor with its latest values and battery level, next to people and checkpoints."
+        },
+        {
+          "t": "Long range, low power",
+          "d": "LoRaWAN suits large sites and battery-powered sensors. Range depends on the building and the gateway position; we check coverage at your site during a pilot."
+        },
+        {
+          "t": "Equipment you choose",
+          "d": "Designed for LoRaWAN gateways and sensors from different manufacturers. Tested with Milesight UG63, EM300-TH, WS202 and Heltec boards; other models are tested first."
+        }
+      ],
+      "diagram": {
+        "title": "From a measurement to a response",
+        "lead": "",
+        "nodes": [
+          {
+            "t": "Sensor",
+            "d": "Temperature, humidity or motion."
+          },
+          {
+            "t": "LoRaWAN gateway",
+            "d": "Collects data over long range."
+          },
+          {
+            "t": "PRIVOX",
+            "d": "Compares values with your thresholds."
+          },
+          {
+            "t": "Dispatchers",
+            "d": "Alarm in the console, notifications on phones."
+          }
+        ]
+      },
+      "roadmap": [
+        {
+          "t": "Temperature, humidity and motion sensors with threshold alarms",
+          "s": "testing"
+        },
+        {
+          "t": "Sensors on the dispatcher map",
+          "s": "testing"
+        },
+        {
+          "t": "History, graphs and CSV export",
+          "s": "planned"
+        },
+        {
+          "t": "Warning when a sensor or gateway goes silent",
+          "s": "planned"
+        },
+        {
+          "t": "Telegram notifications for LoRaWAN sensors",
+          "s": "planned"
+        },
+        {
+          "t": "Parking occupancy sensors and ChirpStack integration",
+          "s": "planned"
+        },
+        {
+          "t": "Extended analytics",
+          "s": "planned"
+        }
+      ],
+      "spec": [
+        {
+          "k": "Radio",
+          "v": "LoRaWAN, EU868"
+        },
+        {
+          "k": "Tested gateway",
+          "v": "Milesight UG63"
+        },
+        {
+          "k": "Tested sensors",
+          "v": "EM300-TH, WS202"
+        },
+        {
+          "k": "Thresholds",
+          "v": "Per sensor"
+        },
+        {
+          "k": "Alerts",
+          "v": "Console, iPhone, Android"
+        },
+        {
+          "k": "State",
+          "v": "In testing with real equipment"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Which sensors work?",
+          "a": "The Milesight EM300-TH (temperature and humidity) and WS202 (motion) are tested with a Milesight UG63 gateway. Other LoRaWAN devices can be added after testing."
+        },
+        {
+          "q": "How long do sensors run on a battery?",
+          "a": "It depends on the model and the reporting interval. We give no figures before our long-term tests are finished."
+        },
+        {
+          "q": "What is the range?",
+          "a": "It depends on the site. Range tests are planned, and we will publish results once verified."
+        },
+        {
+          "q": "Is IoT monitoring ready for real sites?",
+          "a": "Sensor monitoring is in testing with real equipment. We recommend a pilot with agreed success criteria."
+        },
+        {
+          "q": "Do you support parking sensors?",
+          "a": "Not yet. Parking occupancy sensors are on our roadmap."
+        }
+      ]
+    }
   },
-  "features": {
-    "badge": "Core Capabilities",
-    "title": "Everything in One Platform",
-    "subtitle": "Six integrated capabilities that replace fragmented tools with a single operational intelligence layer.",
-    "pttTitle": "Push-To-Talk Communication",
-    "pttDesc": "Private LTE and Wi-Fi PTT networks for instant field-to-command voice coordination.",
-    "sensorsTitle": "Smart Sensor Integration",
-    "sensorsDesc": "Connect environmental, motion, climate and industrial sensors into a unified monitoring network.",
-    "gpsTitle": "GPS Dispatch",
-    "gpsDesc": "Real-time location tracking and intelligent dispatching for field units and mobile teams.",
-    "alertsTitle": "Real-Time Alerts",
-    "alertsDesc": "Instant multi-channel notifications — push, voice, and dashboard alerts — the moment an event is detected.",
-    "dashboardTitle": "Dispatch Dashboard",
-    "dashboardDesc": "Unified operational command interface with live maps, event timelines and team coordination tools.",
-    "infraTitle": "Private Infrastructure",
-    "infraDesc": "Deploy on your own servers or private cloud. Full data sovereignty, no third-party dependencies."
+  "solutions": {
+    "badge": "Solutions",
+    "title": "Where voice, dispatch, patrol and sensors work together",
+    "lead": "Typical scenarios that show what the platform is built for.",
+    "disclaimer": "Illustrations are conceptual. Video surveillance, barrier control, access control and building climate control that may appear in them are not PRIVOX functions: PRIVOX provides voice communication, dispatch, patrol control and sensor alarms.",
+    "items": [
+      {
+        "t": "Security companies",
+        "d": "Radios and phones for guards, documented patrols, SOS and Man Down, and a dispatcher who sees everyone on one map.",
+        "m": "Communication · Dispatch · Guard Patrol",
+        "b": [
+          "Guards stay in touch by radio or phone; SOS and Man Down alerts reach the dispatcher on supported devices.",
+          "The client report shows who marked each point of the route and when.",
+          "The dispatcher sees the team on one map and assigns tasks."
+        ]
+      },
+      {
+        "t": "Building management",
+        "d": "In one console the dispatcher sees rounds of technical rooms and warnings about deviations in temperature and humidity. Sensors are at pilot stage.",
+        "m": "Communication · Guard Patrol · IoT",
+        "b": [
+          "Technicians are reachable by group call, personal call or message wherever they are in the building.",
+          "Rounds of plant rooms and floors with check-points, so every visit is on record.",
+          "Sensor alarms, for example temperature or humidity, arrive in the same console."
+        ]
+      },
+      {
+        "t": "Hotels and resorts",
+        "d": "Reception, housekeeping and maintenance on one channel, tasks for staff and monitoring of technical spaces.",
+        "m": "Communication · Dispatch · IoT",
+        "b": [
+          "Reception, housekeeping and maintenance share one channel, with private calls when needed.",
+          "Tasks for staff are assigned from the console and reach them on their device.",
+          "Temperature sensors in technical spaces alert the person on duty."
+        ]
+      },
+      {
+        "t": "Warehouses and logistics",
+        "d": "Voice between yard, dock and office, multi-stop tasks, and positions of staff.",
+        "m": "Communication · Dispatch",
+        "b": [
+          "Voice between yard, dock and office across a large site, on radios and phones.",
+          "Multi-stop tasks assigned from the dispatcher console.",
+          "Positions of staff on the map and an activity history kept for a limited period."
+        ]
+      },
+      {
+        "t": "Industrial sites",
+        "d": "Reliable voice for shift teams, safety rounds at inspection points and equipment signals from sensors.",
+        "m": "Communication · Guard Patrol · IoT",
+        "b": [
+          "Reliable radio communication for shift work; analog radios can join through the PRIVOX gateway, which is in testing.",
+          "Safety rounds at inspection points with NFC or QR and a record of each visit.",
+          "Sensor alarms appear in the dispatcher console; SOS and Man Down on supported devices."
+        ]
+      },
+      {
+        "t": "Parking",
+        "d": "Staff communication and patrols of car parks today; occupancy sensors are planned.",
+        "m": "Communication · Guard Patrol",
+        "b": [
+          "Attendants and security stay in contact by voice and messages.",
+          "Patrols of levels and entrances with NFC or QR check-points.",
+          "Occupancy sensors are planned; they are not available yet."
+        ]
+      },
+      {
+        "t": "Cold rooms",
+        "d": "Temperature and humidity monitoring with an alert that reaches the person on duty instead of an unwatched screen.",
+        "m": "IoT · Communication"
+      },
+      {
+        "t": "Agriculture",
+        "d": "Sensors for large areas, combined with voice and the positions of the people working there. Coverage is checked at your site during a pilot.",
+        "m": "IoT · Communication"
+      },
+      {
+        "t": "Remote sites",
+        "d": "Unstaffed sites with sensors and periodic patrols, with alarms shown to the dispatchers. A network connection on site is required.",
+        "m": "IoT · Guard Patrol · Dispatch"
+      }
+    ],
+    "ctaTitle": "Have a scenario of your own?",
+    "ctaText": "Tell us about it and we will say honestly whether PRIVOX fits.",
+    "ctaBtn": "Discuss your project",
+    "benefitsTitle": "What PRIVOX gives you",
+    "moreTitle": "More scenarios"
   },
-  "useCases": {
-    "badge": "Applications",
-    "title": "Real-World Applications",
-    "subtitle": "PRIVOX is deployed across industries where operational awareness is mission-critical.",
-    "securityTitle": "Security Monitoring",
-    "securityDesc": "Perimeter protection with instant intrusion alerts, PTT coordination and real-time incident dispatch.",
-    "garageTitle": "Garage & Water Protection",
-    "garageDesc": "Automated detection of water leaks, unauthorized access and environmental anomalies in facilities.",
-    "parkingTitle": "Smart Parking",
-    "parkingDesc": "Live occupancy mapping with sensor-driven indicators, operational alerts and management dashboards.",
-    "industrialTitle": "Industrial Monitoring",
-    "industrialDesc": "Equipment health, process parameters and safety event monitoring for industrial environments.",
-    "agricultureTitle": "Agriculture & Remote Sites",
-    "agricultureDesc": "Long-range LoRaWAN sensors for soil, climate and asset monitoring across vast outdoor areas.",
-    "refrigerationTitle": "Refrigeration & Climate Control",
-    "refrigerationDesc": "Critical temperature and humidity monitoring with automated alerts for cold chain operations."
-  },
-  "pilots": {
-    "badge": "Live Projects",
-    "title": "Pilot Projects",
-    "subtitle": "PRIVOX is already operational. These working deployments demonstrate the platform across real environments.",
-    "climateTitle": "PRIVOX Climate",
-    "climateDesc": "Environmental and refrigeration monitoring with live operational alerts and trend analytics.",
-    "climateStatus": "Pilot",
-    "garageTitle": "PRIVOX Garage",
-    "garageDesc": "Water, movement and facility monitoring for private and technical spaces.",
-    "garageStatus": "Prototype",
-    "parkingTitle": "PRIVOX Parking",
-    "parkingDesc": "Smart parking occupancy and live map coordination with sensor-driven indicators.",
-    "parkingStatus": "Pilot",
-    "pttTitle": "PRIVOX PTT",
-    "pttDesc": "Private LTE/Wi-Fi Push-To-Talk communication for operational field teams.",
-    "pttStatus": "In Development",
-    "statusPilot": "Pilot",
-    "statusProto": "Prototype",
-    "statusDev": "In Development",
-    "viewProject": "View Details"
-  },
-  "tech": {
-    "badge": "Technology",
-    "title": "Connected Technologies",
-    "subtitle": "PRIVOX integrates with industry-standard hardware and communication protocols — no vendor lock-in."
-  },
-  "dashboard": {
-    "badge": "Operations Center",
-    "title": "Command & Control",
-    "subtitle": "The PRIVOX dashboard gives operational teams a complete real-time view of field activity, alerts, and communications.",
-    "liveMap": "Live Map",
-    "alertFeed": "Alert Feed",
-    "units": "Active Units",
-    "sensors": "Sensor Network",
-    "comms": "Communications",
-    "alertWater": "Water leak detected — Garage Sector",
-    "alertTemp": "Temperature high — Cold Storage",
-    "alertPtt": "PTT group active — Security Team",
-    "alertLora": "LoRaWAN sensor online — Parking B",
-    "mapLabel": "Operational Area",
-    "online": "ONLINE",
-    "tracking": "TRACKING",
-    "statusRadiosLabel": "Radios Online",
-    "statusSensorsLabel": "Sensors Active",
-    "statusAlertsLabel": "Alerts Today",
-    "statusGatewaysLabel": "Gateways",
-    "statusRadiosVal": "12 / 12",
-    "statusSensorsVal": "48",
-    "statusAlertsVal": "156",
-    "statusGatewaysVal": "4 / 4"
-  },
-  "why": {
-    "badge": "The PRIVOX Advantage",
-    "title": "Why PRIVOX",
-    "description": "Instead of managing separate radios, alarm systems, GPS trackers and monitoring software, PRIVOX unifies everything into one intelligent operational platform.",
-    "traditionalLabel": "Traditional Approach",
-    "privoxLabel": "PRIVOX Platform",
-    "t1": "Separate radio systems",
-    "t2": "Standalone alarm panels",
-    "t3": "Independent GPS software",
-    "t4": "Disconnected sensor dashboards",
-    "t5": "Manual incident reporting",
-    "p1": "Unified voice & data network",
-    "p2": "Intelligent event processing",
-    "p3": "Integrated GPS dispatch",
-    "p4": "Real-time sensor monitoring",
-    "p5": "Automated alert routing"
+  "devices": {
+    "badge": "Equipment",
+    "title": "Compatible equipment",
+    "lead": "What we have tested with PRIVOX. The list grows as we test more.",
+    "disclaimer": "“Tested” means we tried the item ourselves with PRIVOX. It is not a certificate, and manufacturers are not our partners. Product names belong to their owners and are used only to identify equipment.",
+    "groups": [
+      {
+        "t": "Radios",
+        "items": [
+          {
+            "n": "Inrico T320",
+            "note": "Android PoC radio. Voice, SOS and check-in. No NFC.",
+            "s": "tested"
+          },
+          {
+            "n": "Eevin ET398",
+            "note": "Android PoC radio. Voice and NFC patrol verified; behaviour with the screen off depends on device settings.",
+            "s": "tested"
+          },
+          {
+            "n": "Telox TE320",
+            "note": "Android PoC radio. Voice and NFC patrol verified; behaviour with the screen off depends on device settings. SOS is available through the menu.",
+            "s": "tested"
+          },
+          {
+            "n": "IP810 (Android PoC radio)",
+            "note": "Works with PRIVOX. Long operation and NFC not yet verified.",
+            "s": "partial"
+          }
+        ]
+      },
+      {
+        "t": "Smartphones and web",
+        "items": [
+          {
+            "n": "Android phones",
+            "note": "PRIVOX app for Android.",
+            "s": "tested"
+          },
+          {
+            "n": "iPhone",
+            "note": "PRIVOX app through TestFlight. Incoming calls ring on a locked phone. Points are confirmed by QR code or link; the NFC tag identifier is not read.",
+            "s": "tested"
+          },
+          {
+            "n": "Web console",
+            "note": "Computer browser for users and dispatchers.",
+            "s": "tested"
+          }
+        ]
+      },
+      {
+        "t": "NFC tags and QR",
+        "items": [
+          {
+            "n": "NTAG215 tags",
+            "note": "Used in tests. Standard tags can be copied, so they do not prove presence on their own.",
+            "s": "tested"
+          },
+          {
+            "n": "QR codes",
+            "note": "Printed from the console for every checkpoint.",
+            "s": "tested"
+          }
+        ]
+      },
+      {
+        "t": "LoRaWAN gateways and sensors",
+        "items": [
+          {
+            "n": "Milesight UG63 gateway",
+            "note": "EU868, tested with its embedded network server.",
+            "s": "tested"
+          },
+          {
+            "n": "Milesight EM300-TH",
+            "note": "Temperature and humidity, threshold alarms tested.",
+            "s": "tested"
+          },
+          {
+            "n": "Milesight WS202",
+            "note": "Motion yes/no, alarm tested.",
+            "s": "tested"
+          },
+          {
+            "n": "Heltec LoRaWAN boards",
+            "note": "Data path tested on the bench.",
+            "s": "partial"
+          },
+          {
+            "n": "Other gateways and sensors",
+            "note": "Through a LoRaWAN network server; each model is tested first.",
+            "s": "planned"
+          }
+        ]
+      },
+      {
+        "t": "Analog radios",
+        "items": [
+          {
+            "n": "PRIVOX analog radio gateway",
+            "note": "PRIVOX interface unit that connects the audio and PTT line of an ordinary analog radio to a PRIVOX group.",
+            "s": "testing"
+          }
+        ]
+      }
+    ],
+    "ctaTitle": "Using different equipment?",
+    "ctaText": "Tell us the models. We will say what we have tested and what we would need to test.",
+    "ctaBtn": "Ask about integration"
   },
   "contact": {
-    "badge": "Get Started",
-    "title": "Request a Demo",
-    "subtitle": "See PRIVOX in action. Our team will walk you through a live deployment tailored to your operational environment.",
-    "namePlaceholder": "Your Name",
-    "companyPlaceholder": "Company / Organization",
-    "emailPlaceholder": "Email Address",
-    "messagePlaceholder": "Tell us about your operational environment...",
-    "sendBtn": "Send Request",
-    "demoBtn": "Schedule Demo",
-    "info1": "Response within 24 hours",
-    "info2": "No commitment required",
-    "info3": "Custom demo available"
+    "badge": "Contact",
+    "title": "Tell us about your project",
+    "lead": "Ask a question, request a demonstration, or propose a collaboration. We will get back to you.",
+    "name": "Name",
+    "company": "Company (optional)",
+    "email": "Email for the reply",
+    "topic": "Subject",
+    "topics": {
+      "general": "General question",
+      "demo": "Demo request",
+      "pilot": "Pilot project",
+      "partnership": "Collaboration",
+      "integration": "Equipment integration",
+      "other": "Other"
+    },
+    "message": "Message",
+    "messageHint": "Describe your site, your team and what you need to control.",
+    "consent": "I agree that PRIVOX uses these details to reply to my message. See",
+    "privacyLink": "how the data is handled",
+    "send": "Send message",
+    "sending": "Sending…",
+    "success": "Thank you. Your message was sent and we will reply to the address you gave.",
+    "errorGeneric": "The message could not be sent. Please try again later.",
+    "errorValidation": "Please check the highlighted fields.",
+    "errorRate": "Too many attempts. Please try again later.",
+    "required": "This field is required",
+    "invalidEmail": "Enter a valid email address",
+    "tooShort": "Please write a little more",
+    "needConsent": "Consent is required to send the message",
+    "testMode": "Test mode: messages are not delivered.",
+    "nextTitle": "What happens next",
+    "next": [
+      "We read your message.",
+      "We reply to the email address you provide.",
+      "If it fits, we agree on a demonstration."
+    ],
+    "disabledTitle": "The contact form is being prepared",
+    "disabledText": "We are completing the data protection information before accepting messages through the site. Meanwhile you can look at the live demo.",
+    "demoBtn": "Open live demo",
+    "disabledLead": "Messages through the site are not accepted yet.",
+    "testDone": "Test completed. No email was sent.",
+    "confirmAgain": "Please check your details and press Send once more."
+  },
+  "privacy": {
+    "title": "Privacy of the contact form",
+    "intro": "This page describes how messages sent through the contact form are handled.",
+    "dataTitle": "What we collect",
+    "data": "Name, optional company, email address, subject and the text of the message that you type into the form.",
+    "useTitle": "What we use it for",
+    "use": "Only to reply to your message about PRIVOX, a demonstration or a collaboration. The data is not used for advertising and is not sold.",
+    "pendingTitle": "Controller and full notice",
+    "pending": "PRIVOX is in preparation and not yet a registered company. The responsible controller, retention period, your rights and the contact for data requests will be published here before the contact form is opened to the public."
   },
   "footer": {
-    "description": "Unified voice, sensor and dispatch platform for modern operational environments.",
+    "description": "Professional communication and operational control: voice, dispatch, patrol control and IoT in one platform.",
     "platform": "Platform",
-    "company": "Company",
-    "linksFeatures": "Features",
-    "linksUseCases": "Use Cases",
-    "linksPilots": "Pilot Projects",
-    "linksTech": "Technology",
-    "linksAbout": "About",
-    "linksContact": "Contact",
-    "linksPrivacy": "Privacy Policy",
-    "copyright": "© 2025 PRIVOX. All rights reserved.",
-    "tagline": "Operational Intelligence Platform",
-    "linksDemo": "Live demo",
-    "linksApp": "Open the app"
+    "resources": "Resources",
+    "privacy": "Privacy",
+    "presentation": "Business presentation",
+    "gateway": "Analog radio gateway",
+    "copyright": "© 2026 PRIVOX",
+    "note": "Product states on this site describe the real state of development."
+  },
+  "alt": {
+    "hero": "PRIVOX ecosystem: radio, dispatcher console, smartphone, NFC tag and QR code, analog radio gateway and IoT sensor",
+    "communication": "Radio and smartphone running PRIVOX (concept illustration)",
+    "dispatch": "Dispatcher workstation with the PRIVOX map (concept illustration)",
+    "patrol": "Security officer reading an NFC tag with a radio (concept illustration)",
+    "iot": "LoRaWAN gateway and sensors (concept illustration)",
+    "shotRadio": "PRIVOX on a professional radio",
+    "shotPhone": "PRIVOX on a smartphone",
+    "shotTasks": "A multi-stop task in PRIVOX",
+    "shotMap": "PRIVOX dispatcher map",
+    "shotPatrol": "PRIVOX checkpoints with NFC tag and visit history",
+    "ecosystem": "PRIVOX ecosystem"
   }
 }

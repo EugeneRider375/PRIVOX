@@ -1,245 +1,991 @@
 {
+  "meta": {
+    "home": {
+      "title": "PRIVOX — Communication professionnelle et pilotage opérationnel",
+      "description": "PRIVOX réunit communication vocale, supervision, contrôle de rondes et surveillance IoT dans une seule plateforme pour radios, smartphones et web."
+    },
+    "communication": {
+      "title": "PRIVOX Communication — push-to-talk professionnel",
+      "description": "Push-to-talk de groupe et appels personnels sur radios, smartphones et navigateur. SOS et GPS. Détection de chute sur les appareils Android compatibles."
+    },
+    "dispatch": {
+      "title": "PRIVOX Dispatch — carte, alarmes, tâches et rapports",
+      "description": "Une console pour les personnes, les positions, les groupes vocaux, les alarmes, les tâches, la configuration des équipements et les rapports."
+    },
+    "patrol": {
+      "title": "PRIVOX Guard Patrol — contrôle de rondes NFC et QR",
+      "description": "Points de contrôle NFC et QR, parcours, historique des passages et rapports pour les équipes de sécurité."
+    },
+    "iot": {
+      "title": "PRIVOX IoT — capteurs LoRaWAN et alertes",
+      "description": "Capteurs de température, d’humidité et de mouvement en LoRaWAN avec seuils ; alarmes dans la console et notifications sur téléphone."
+    },
+    "solutions": {
+      "title": "Solutions PRIVOX par secteur",
+      "description": "Comment la voix, la supervision, les rondes et les capteurs fonctionnent ensemble : sécurité, bâtiments, hôtels, logistique, industrie et sites isolés."
+    },
+    "devices": {
+      "title": "Équipements compatibles PRIVOX",
+      "description": "Radios, smartphones, étiquettes NFC, passerelles et capteurs LoRaWAN testés avec PRIVOX."
+    },
+    "contact": {
+      "title": "Contacter PRIVOX",
+      "description": "Parlez-nous de votre projet, posez une question ou proposez une collaboration."
+    },
+    "privacy": {
+      "title": "Confidentialité — PRIVOX",
+      "description": "Comment sont traités les messages envoyés via le formulaire de contact PRIVOX."
+    }
+  },
   "nav": {
     "platform": "Plateforme",
     "communication": "Communication",
-    "monitoring": "Surveillance",
-    "lorawan": "LoRaWAN",
-    "features": "Fonctionnalités",
-    "useCases": "Applications",
-    "pilots": "Projets",
-    "technology": "Technologies",
+    "dispatch": "Supervision",
+    "patrol": "Guard Patrol",
+    "iot": "IoT",
+    "solutions": "Solutions",
+    "devices": "Équipements",
     "contact": "Contact",
-    "requestDemo": "Demander une démo",
+    "contactUs": "Nous contacter",
     "liveDemo": "Démo en ligne",
-    "openApp": "Ouvrir l'app"
+    "openApp": "Ouvrir l’application",
+    "menu": "Menu",
+    "language": "Langue",
+    "home": "Accueil PRIVOX",
+    "main": "Principale"
   },
-  "hero": {
-    "badge": "Plateforme Opérationnelle",
-    "title": "PRIVOX",
-    "subtitle": "Plateforme unifiée de communication, capteurs et dispatch",
-    "description": "Communication vocale en temps réel, suivi GPS, capteurs intelligents et alertes opérationnelles — connectés dans une seule plateforme intelligente.",
-    "exploreBtn": "Explorer la plateforme",
-    "demoBtn": "Demander une démo",
-    "floatAlert": "Alerte eau détectée",
-    "floatAlertSub": "Capteur garage — Zone A",
-    "floatAlertTime": "À l'instant",
-    "floatGps": "Unité 7 — Active",
-    "floatGpsSub": "47 km/h · GPS en ligne",
-    "floatVoice": "Groupe PTT en ligne",
-    "floatVoiceSub": "Équipe sécurité · 4 unités",
-    "floatLora": "Événement LoRaWAN",
-    "floatLoraSub": "Parking B · Capteur actif",
-    "statsNodes": "Nœuds actifs",
-    "statsAlerts": "Alertes/jour",
-    "statsUptime": "Disponibilité"
+  "status": {
+    "available": "Disponible",
+    "firstRelease": "Première version",
+    "testing": "En test",
+    "planned": "Prévu",
+    "tested": "Testé",
+    "partial": "Partiellement vérifié"
   },
-  "howItWorks": {
-    "badge": "Architecture",
-    "title": "Comment fonctionne PRIVOX",
-    "subtitle": "Une architecture opérationnelle à trois niveaux reliant les dispositifs de terrain aux équipes de commandement en temps réel.",
-    "layer1": "Capteurs & Dispositifs",
-    "layer1sub": "Capteurs déployés sur le terrain, unités GPS et matériel de communication",
-    "core": "NOYAU PRIVOX",
-    "coreDesc": "Traitement des événements · Dispatch intelligent · Alertes en temps réel",
-    "layer3": "Équipes & Tableaux de bord",
-    "layer3sub": "Radios, applications mobiles et postes de dispatch opérationnel",
-    "step1Title": "Les capteurs détectent les événements",
-    "step1Desc": "Fuites d'eau, intrusions, changements environnementaux, occupation des parkings et incidents opérationnels sont capturés instantanément.",
-    "step2Title": "PRIVOX analyse la situation",
-    "step2Desc": "La plateforme traite les événements en temps réel et achemine intelligemment les alertes aux bonnes équipes.",
-    "step3Title": "Les équipes répondent immédiatement",
-    "step3Desc": "Communication vocale, dispatch GPS et coordination opérationnelle en temps réel — sans délai."
+  "common": {
+    "learnMore": "En savoir plus",
+    "faqTitle": "Questions et réponses",
+    "specsTitle": "En bref",
+    "roadmapTitle": "Ce qui est disponible et ce qui arrive",
+    "statusLegend": "Nous indiquons l’état réel de chaque fonction.",
+    "shotNote": "Capture d’écran de l’interface, données de test.",
+    "ctaProject": "Parler de votre projet",
+    "illustrationNote": "Illustration conceptuelle. Les écrans montrent la vraie interface PRIVOX (données de test).",
+    "inProductTitle": "Dans le produit",
+    "inProductNote": "Captures d’écran de la vraie interface PRIVOX avec des données de test.",
+    "illustrationOnly": "Illustration conceptuelle, et non la photographie d’un modèle d’appareil précis."
   },
-  "platformPillars": {
-    "badge": "Architecture de la plateforme",
-    "title": "Trois niveaux. Une plateforme opérationnelle.",
-    "subtitle": "PRIVOX connecte communication, surveillance et réseaux de capteurs longue portée dans un environnement opérationnel unifié.",
-    "commTitle": "PRIVOX Communication",
-    "commDesc": "Communication Push-To-Talk privée LTE/Wi-Fi pour équipes, opérateurs et unités terrain.",
-    "commPoint1": "Support radios Android PoC",
-    "commPoint2": "Groupes et canaux vocaux",
-    "commPoint3": "Partage de position GPS",
-    "commPoint4": "Coordination de dispatch",
-    "commPoint5": "Alertes vocales d'urgence",
-    "commDiag1": "Radio PoC",
-    "commDiag2": "PRIVOX",
-    "commDiag3": "Dispatch",
-    "monTitle": "PRIVOX Monitoring",
-    "monDesc": "Surveillance par capteurs pour bâtiments, garages, réfrigération, climat et environnements de sécurité.",
-    "monPoint1": "Température et humidité",
-    "monPoint2": "Détection de fuites d'eau",
-    "monPoint3": "Mouvement et événements portes",
-    "monPoint4": "Tableau de bord opérationnel",
-    "monPoint5": "Acheminement automatique des alertes",
-    "monDiag1": "Capteurs",
-    "monDiag2": "PRIVOX",
-    "monDiag3": "Alertes",
-    "loraTitle": "PRIVOX LoRaWAN",
-    "loraDesc": "Connectivité longue portée basse consommation pour sites distants, parkings, fermes et infrastructure.",
-    "loraPoint1": "Capteurs autonomes sur batterie",
-    "loraPoint2": "Connectivité longue portée",
-    "loraPoint3": "Intégration de passerelles",
-    "loraPoint4": "Acheminement d'événements MQTT",
-    "loraPoint5": "Surveillance opérationnelle à distance",
-    "loraDiag1": "Capteur LoRa",
-    "loraDiag2": "Passerelle",
-    "loraDiag3": "PRIVOX",
-    "learnMore": "En savoir plus"
+  "home": {
+    "hero": {
+      "badge": "Plateforme PRIVOX",
+      "title": "Communication professionnelle et pilotage opérationnel",
+      "subtitle": "PRIVOX réunit communication vocale, supervision, contrôle de rondes et surveillance IoT dans une seule plateforme.",
+      "ctaProject": "Parler de votre projet",
+      "ctaDemo": "Ouvrir la démo",
+      "ctaExplore": "Découvrir la plateforme"
+    },
+    "eco": {
+      "dispatcher": "PRIVOX Dispatch",
+      "radio": "Radios",
+      "phone": "Smartphones",
+      "nfc": "NFC / QR",
+      "iot": "Capteurs IoT",
+      "gateway": "Passerelle radios analogiques"
+    },
+    "modules": {
+      "badge": "Une plateforme, quatre modules",
+      "title": "Tout ce dont vos équipes et votre site ont besoin",
+      "lead": "L’opérateur voit l’équipe sur la carte, joint un collaborateur par radio ou smartphone, attribue une mission et suit son exécution dans une seule fenêtre."
+    },
+    "capabilities": {
+      "badge": "Fonctions",
+      "title": "Du premier appel au rapport final",
+      "items": [
+        {
+          "t": "Push-to-talk de groupe",
+          "d": "Une pression sur la touche PTT et tout le groupe vous entend, sur radios, téléphones et web."
+        },
+        {
+          "t": "Appels individuels",
+          "d": "Appelez un collègue directement ou parlez en privé avec l’opérateur."
+        },
+        {
+          "t": "SOS et Man Down",
+          "d": "Une alarme SOS parvient à la console de l’opérateur ; la détection de chute (Man Down) en déclenche une automatiquement sur les appareils Android compatibles."
+        },
+        {
+          "t": "GPS et carte",
+          "d": "Voyez où sont les personnes et pointez leur arrivée."
+        },
+        {
+          "t": "Messages",
+          "d": "Messages de groupe et privés, photos et messages vocaux."
+        },
+        {
+          "t": "Tâches et parcours",
+          "d": "Confiez des tâches, des livraisons et des parcours à plusieurs points, et suivez-les jusqu’au bout."
+        },
+        {
+          "t": "Rapports",
+          "d": "Journaux d’appels et de PTT, historique des rondes et rapport hebdomadaire pour le propriétaire."
+        },
+        {
+          "t": "Gestion des équipements",
+          "d": "Utilisateurs, groupes et fonctions de chaque radio se règlent depuis une seule console."
+        },
+        {
+          "t": "Radios analogiques via la passerelle",
+          "d": "Le raccordement de radios analogiques existantes par la passerelle PRIVOX est en cours d’essai. Nous vérifions votre modèle de radio pour un pilote."
+        }
+      ]
+    },
+    "showcase": [
+      {
+        "badge": "Communication",
+        "t": "La voix sur chaque appareil",
+        "d": "Un vrai bouton PTT sur une radio professionnelle, le même groupe sur smartphone et sur le web. Tout le monde reste dans la même conversation, quel que soit l’appareil.",
+        "p": [
+          "Appels de groupe et individuels",
+          "Appels entrants sur téléphone verrouillé",
+          "SOS, détection de chute et GPS"
+        ],
+        "href": "communication"
+      },
+      {
+        "badge": "Supervision",
+        "t": "Tout le site sur une carte",
+        "d": "Personnes, points de contrôle et capteurs ensemble. L’opérateur écoute les groupes, reçoit les alarmes et attribue des tâches sans changer d’outil.",
+        "p": [
+          "Position de chaque agent et heure de la dernière mise à jour",
+          "Alarmes et incidents au même endroit",
+          "Rapports et historique d’activité"
+        ],
+        "href": "dispatch"
+      },
+      {
+        "badge": "Tâches",
+        "t": "Des missions envoyées aux équipes sur le terrain",
+        "d": "Une tâche, une livraison ou un parcours à plusieurs points arrive sur la radio ou le téléphone, avec les étapes, la navigation et une confirmation claire de chacune.",
+        "p": [
+          "Délais d’acceptation et rappels",
+          "Navigation vers chaque point",
+          "Avancement visible de l’opérateur"
+        ],
+        "href": "dispatch"
+      },
+      {
+        "badge": "Guard Patrol",
+        "t": "Un contrôle de ronde avec trace des passages",
+        "d": "Des étiquettes NFC et des QR codes à chaque point, des parcours dans un ordre défini et la trace de qui a validé chaque point et quand.",
+        "p": [
+          "Points de contrôle NFC et QR",
+          "Parcours et avancement en direct",
+          "Historique des passages et rapports"
+        ],
+        "href": "guard-patrol"
+      }
+    ],
+    "flow": {
+      "badge": "Fonctionnement",
+      "title": "Du terrain au poste de supervision, et retour",
+      "nodes": [
+        {
+          "t": "Sur le terrain",
+          "d": "Radios, téléphones, points NFC et QR, GPS et capteurs LoRaWAN."
+        },
+        {
+          "t": "Plateforme PRIVOX",
+          "d": "Groupes, règles, seuils, parcours et historique."
+        },
+        {
+          "t": "Vos équipes",
+          "d": "Opérateurs et équipes sur la console, la radio et le téléphone."
+        }
+      ]
+    },
+    "solutions": {
+      "badge": "Solutions",
+      "title": "Pour les sites en activité continue",
+      "lead": "Sécurité, bâtiments, hôtels, logistique, industrie, parkings, chambres froides, exploitations agricoles et sites isolés.",
+      "cta": "Toutes les solutions"
+    },
+    "faq": {
+      "title": "Questions et réponses",
+      "items": [
+        {
+          "q": "Avec quels équipements PRIVOX fonctionne-t-il ?",
+          "a": "Radios Android PoC comme les Inrico T320, Eevin ET398 et Telox TE320, téléphones Android, iPhone et tout navigateur d’ordinateur. Les capteurs LoRaWAN et les étiquettes NFC sont aussi pris en charge. Voir la page des équipements."
+        },
+        {
+          "q": "Faut-il une connexion Internet ?",
+          "a": "Oui. La voix, les positions et les alarmes passent par le Wi-Fi ou les données mobiles (4G/LTE). Le fonctionnement sans réseau n’est pas pris en charge."
+        },
+        {
+          "q": "Peut-on garder nos radios analogiques ?",
+          "a": "La passerelle PRIVOX est conçue pour relier une radio analogique à un groupe PRIVOX et elle est en cours d’essai. Pour un pilote, nous vérifions votre modèle de radio."
+        },
+        {
+          "q": "La lecture NFC fonctionne-t-elle sur toutes les radios ?",
+          "a": "La lecture NFC est vérifiée sur les Telox TE320 et Eevin ET398 ; le comportement écran éteint dépend des réglages de l’appareil. Les autres modèles doivent d’abord être testés."
+        },
+        {
+          "q": "PRIVOX peut-il tourner sur notre propre serveur ?",
+          "a": "Il peut être installé sur un serveur que vous contrôlez. Les notifications push vers les téléphones passent toujours par les services d’Apple et de Google."
+        },
+        {
+          "q": "Comment commencer ?",
+          "a": "Parlez-nous de votre site et de votre équipe. Nous vous proposerons une démonstration puis, si cela convient, un projet pilote."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Parlez-nous de votre projet",
+      "text": "Décrivez votre site, votre équipe et ce que vous devez contrôler. Nous reviendrons vers vous avec la prochaine étape.",
+      "btn": "Parler de votre projet"
+    }
   },
-  "systemLayers": {
-    "badge": "Comment ça se connecte",
-    "title": "Au cœur de la plateforme",
-    "subtitle": "Chaque niveau est conçu pour fonctionner indépendamment et ensemble — offrant une conscience situationnelle complète.",
-    "commTitle": "Niveau Communication",
-    "commText": "PRIVOX connecte les équipes terrain via des radios Push-To-Talk LTE et Wi-Fi. Les opérateurs communiquent instantanément, coordonnent les groupes et reçoivent des alertes vocales urgentes directement depuis la plateforme.",
-    "commLabel1": "Radios PoC",
-    "commLabel2": "Noyau PRIVOX",
-    "commLabel3": "Dispatch",
-    "commStatus": "Voix · GPS · Dispatch",
-    "monTitle": "Niveau Surveillance",
-    "monText": "Les capteurs détectent les événements réels — fuites d'eau, changements de température, mouvements, état des équipements. PRIVOX transforme ces événements en alertes opérationnelles pour les bonnes équipes.",
-    "monLabel1": "Capteurs",
-    "monLabel2": "Noyau PRIVOX",
-    "monLabel3": "Alertes & Tableau de bord",
-    "monStatus": "Capteurs · Alertes · Analytique",
-    "loraTitle": "Niveau LoRaWAN",
-    "loraText": "Les dispositifs LoRaWAN connectent des capteurs distants basse consommation sur de longues distances — idéal pour parkings, agriculture, garages, entrepôts et infrastructure sur de grandes surfaces.",
-    "loraLabel1": "Capteurs LoRaWAN",
-    "loraLabel2": "Passerelle",
-    "loraLabel3": "Noyau PRIVOX",
-    "loraLabel4": "Opérateurs",
-    "loraStatus": "Longue portée · Basse consommation · Autonome"
+  "modules": {
+    "communication": {
+      "name": "Communication",
+      "tag": "Communication vocale",
+      "short": "Appels de groupe et individuels sur radios, smartphones et web.",
+      "points": [
+        "Push-to-talk de groupe et appels individuels",
+        "Radios, Android, iPhone et web",
+        "SOS et GPS ; détection de chute sur Android"
+      ],
+      "title": "PRIVOX Communication",
+      "lead": "Une voix claire entre tous les acteurs du site : agents, techniciens, chauffeurs et responsables. Une pression pour parler à tout un groupe, un appel pour joindre une personne.",
+      "features": [
+        {
+          "t": "Push-to-talk de groupe",
+          "d": "Une pression sur la touche PTT et tout le groupe vous entend. Chacun peut appartenir à plusieurs groupes et passer de l’un à l’autre."
+        },
+        {
+          "t": "Appels individuels",
+          "d": "Appelez un collègue directement, ou parlez en privé avec l’opérateur quand c’est urgent."
+        },
+        {
+          "t": "Appels sur téléphone verrouillé",
+          "d": "Un appel urgent sonne sur un téléphone Android ou un iPhone verrouillé comme un appel ordinaire : un responsable joint rapidement tout un groupe."
+        },
+        {
+          "t": "SOS et Man Down",
+          "d": "Une alarme SOS part vers la console de l’opérateur depuis l’application ou, sur les radios compatibles, depuis le menu. Sur les appareils Android compatibles, la détection de chute (Man Down) déclenche l’alarme automatiquement."
+        },
+        {
+          "t": "Positions et pointage d’arrivée",
+          "d": "Positions GPS sur la carte et pointage « je suis arrivé » pour coordonner les personnes sur le terrain."
+        },
+        {
+          "t": "Messages",
+          "d": "Messages de groupe et privés, photos et messages vocaux dans la même application."
+        },
+        {
+          "t": "Radios analogiques via la passerelle",
+          "d": "La passerelle PRIVOX est conçue pour relier une radio analogique ordinaire à un groupe PRIVOX. Elle est en cours d’essai ; nous vérifions votre modèle de radio pour un pilote."
+        },
+        {
+          "t": "Gestion centralisée",
+          "d": "L’administrateur configure utilisateurs, groupes, rôles, durées d’accès et fonctions de chaque radio, et émet codes de connexion et invitations QR."
+        }
+      ],
+      "diagram": {
+        "title": "Des radios analogiques dans le même groupe",
+        "lead": "La passerelle PRIVOX, en cours d’essai, relie une radio analogique à un groupe PRIVOX, avec les smartphones et les radios PoC.",
+        "nodes": [
+          {
+            "t": "Radio analogique",
+            "d": "Une radio existante ; la compatibilité est vérifiée modèle par modèle."
+          },
+          {
+            "t": "Passerelle PRIVOX",
+            "d": "Relie l’audio et la ligne PTT de la radio à la plateforme PRIVOX."
+          },
+          {
+            "t": "Groupe PRIVOX",
+            "d": "Téléphones, radios PoC, web et opérateur entendent et répondent."
+          }
+        ]
+      },
+      "spec": [
+        {
+          "k": "Appareils",
+          "v": "Radios Android PoC, téléphones Android, iPhone, web"
+        },
+        {
+          "k": "Réseau",
+          "v": "Wi-Fi et 4G/LTE"
+        },
+        {
+          "k": "Appels",
+          "v": "Push-to-talk de groupe et appels individuels"
+        },
+        {
+          "k": "Alarmes",
+          "v": "SOS ; détection de chute sur Android compatible"
+        },
+        {
+          "k": "Radios analogiques",
+          "v": "Via la passerelle PRIVOX"
+        },
+        {
+          "k": "Installation",
+          "v": "Serveur PRIVOX ou votre propre serveur"
+        }
+      ],
+      "faq": [
+        {
+          "q": "La voix fonctionne-t-elle sans Internet ?",
+          "a": "La voix passe par le Wi-Fi ou les données mobiles (4G/LTE). Le fonctionnement sans réseau n’est pas pris en charge."
+        },
+        {
+          "q": "Quelles radios et quels téléphones sont pris en charge ?",
+          "a": "Radios Android PoC comme les Inrico T320, Eevin ET398 et Telox TE320, téléphones Android, iPhone et tout navigateur d’ordinateur. Voir la page des équipements."
+        },
+        {
+          "q": "Les appels entrants fonctionnent-ils sur un téléphone verrouillé ?",
+          "a": "Oui. Sur Android et iPhone, un appel urgent sonne comme un appel ordinaire, même téléphone verrouillé. Le comportement dépend du modèle et des réglages du système."
+        },
+        {
+          "q": "SOS et Man Down sont-ils disponibles sur tous les appareils ?",
+          "a": "Le SOS fonctionne sur les radios, les téléphones et le navigateur ; son déclenchement dépend de l’appareil (sur la Telox TE320, par le menu). Man Down est la détection automatique de chute sur les appareils Android compatibles ; elle n’est pas proposée sur iPhone."
+        },
+        {
+          "q": "Peut-on garder nos radios analogiques ?",
+          "a": "La passerelle PRIVOX est conçue pour cela et en cours d’essai. Pour un pilote, nous vérifions votre modèle de radio et le raccordement."
+        }
+      ]
+    },
+    "dispatch": {
+      "name": "Dispatch",
+      "tag": "Supervision opérationnelle",
+      "short": "Une carte et une console pour les personnes, alarmes, tâches et rapports.",
+      "points": [
+        "Carte en direct des personnes et appareils",
+        "Alarmes, incidents et tâches",
+        "Historique et rapports"
+      ],
+      "title": "PRIVOX Dispatch",
+      "lead": "Tout ce dont l’opérateur a besoin dans une seule fenêtre : où sont les personnes, qui parle, ce qui s’est passé et ce qu’il faut faire.",
+      "features": [
+        {
+          "t": "Carte en direct",
+          "d": "Personnel, radios, points de contrôle et capteurs sur une même carte, avec l’ancienneté de chaque position visible d’un coup d’œil."
+        },
+        {
+          "t": "Groupes vocaux",
+          "d": "Écoutez le groupe choisi et parlez en privé avec n’importe quel utilisateur."
+        },
+        {
+          "t": "Alarmes et incidents",
+          "d": "SOS, Man Down, alarmes de capteurs et appels à l’opérateur arrivent au même endroit pour être acquittés puis clos."
+        },
+        {
+          "t": "Tâches et parcours",
+          "d": "Attribuez tâches simples, livraisons et parcours à plusieurs points. Le personnel accepte, suit les étapes et confirme ; une acceptation tardive déclenche un rappel."
+        },
+        {
+          "t": "Rapports et historique",
+          "d": "L’opérateur dispose du journal des appels et du PTT et des rapports ; l’administrateur dispose en plus du journal de ses actions. Le propriétaire peut ouvrir un rapport hebdomadaire."
+        },
+        {
+          "t": "Contrôle des équipements",
+          "d": "Choisissez les fonctions de chaque radio ou téléphone (radio, messagerie, tâches, rondes, capteurs, détection de chute) et donnez l’accès depuis la même console."
+        },
+        {
+          "t": "Rôles et organisations",
+          "d": "Administrateurs, opérateurs limités à leurs groupes et organisations distinctes dans un même système."
+        },
+        {
+          "t": "Invitations",
+          "d": "Invitez des personnes par carte QR ou lien, avec un accès qui expire quand vous le décidez."
+        }
+      ],
+      "diagram": {
+        "title": "Une vue unique de toute l’activité",
+        "lead": "Tout ce qui se passe sur le terrain arrive dans une seule console.",
+        "nodes": [
+          {
+            "t": "Personnes et appareils",
+            "d": "Positions, voix, alarmes et pointages."
+          },
+          {
+            "t": "PRIVOX",
+            "d": "Groupes, règles, incidents et historique."
+          },
+          {
+            "t": "Console de supervision",
+            "d": "Carte, tâches, rapports et contrôle."
+          }
+        ]
+      },
+      "spec": [
+        {
+          "k": "Console",
+          "v": "Tout navigateur web récent"
+        },
+        {
+          "k": "Carte",
+          "v": "Personnes, points de contrôle et capteurs"
+        },
+        {
+          "k": "Rôles",
+          "v": "Administrateur, opérateur, utilisateur"
+        },
+        {
+          "k": "Tâches",
+          "v": "Simple, livraison, appel, parcours à plusieurs points"
+        },
+        {
+          "k": "Rapports",
+          "v": "Rapport hebdomadaire (propriétaire), journal d’appels, journal d’actions (administrateur)"
+        },
+        {
+          "k": "Accès",
+          "v": "Invitation QR, code de connexion, date d’expiration"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Plusieurs opérateurs peuvent-ils travailler en même temps ?",
+          "a": "Oui. Un opérateur peut être limité à certains groupes."
+        },
+        {
+          "q": "Qui reçoit les alarmes de capteurs ?",
+          "a": "Actuellement tous les opérateurs de l’organisation. Un routage par groupes de opérateurs est prévu."
+        },
+        {
+          "q": "Où sont conservées les données ?",
+          "a": "Sur le serveur PRIVOX. Une installation sur votre propre serveur est possible, demandez-nous."
+        },
+        {
+          "q": "Peut-on consulter les événements passés ?",
+          "a": "Oui. Les journaux d’appels et de PTT, les passages de ronde, les tâches et les actions des administrateurs peuvent être consultés. Les messages et l’historique des positions sont conservés pendant une durée limitée (30 jours). L’historique des capteurs est prévu."
+        }
+      ]
+    },
+    "patrol": {
+      "name": "Guard Patrol",
+      "tag": "Contrôle de rondes",
+      "short": "Points de contrôle NFC et QR, parcours et trace de chaque passage.",
+      "points": [
+        "Points de contrôle NFC et QR",
+        "Parcours dans un ordre défini",
+        "Historique des passages et carte"
+      ],
+      "title": "PRIVOX Guard Patrol",
+      "lead": "Suivez l’avancement d’une ronde et vérifiez qui a validé chaque point et quand. Pour chaque scan, le mode de validation (NFC ou QR) est indiqué. Nous recommandons de commencer par un pilote sur votre site.",
+      "features": [
+        {
+          "t": "Étiquettes NFC et QR codes",
+          "d": "Marquez chaque point avec un QR code imprimé, une étiquette NFC ou les deux. L’opérateur lie une étiquette à un point depuis la console."
+        },
+        {
+          "t": "Parcours",
+          "d": "Construisez un parcours comme une liste ordonnée de points et lancez-le pour une personne. Chaque passage est enregistré pour le point suivant du parcours."
+        },
+        {
+          "t": "Résultat clair sur la radio",
+          "d": "La radio affiche un écran vert avec le nom du point, ou rouge avec la raison, et émet des sons distincts."
+        },
+        {
+          "t": "Lecture NFC et écran",
+          "d": "La lecture NFC est vérifiée sur les Telox TE320 et Eevin ET398. Le comportement écran éteint dépend des réglages de l’appareil."
+        },
+        {
+          "t": "Points de contrôle sur la carte",
+          "d": "Les points apparaissent sur la carte de l’opérateur à côté des personnes et des capteurs."
+        },
+        {
+          "t": "Historique et rapports",
+          "d": "Chaque passage est conservé avec l’heure, la personne et, pour les scans, le mode (NFC ou QR), avec l’avancement des rondes et des rapports hebdomadaires."
+        }
+      ],
+      "diagram": {
+        "title": "Une ronde, de la préparation au rapport",
+        "lead": "",
+        "nodes": [
+          {
+            "t": "Préparer",
+            "d": "L’opérateur crée les points, pose étiquettes ou QR codes sur site et construit un parcours."
+          },
+          {
+            "t": "Lancer",
+            "d": "Le parcours est attribué à un agent et apparaît dans ses tâches."
+          },
+          {
+            "t": "Faire la ronde",
+            "d": "À chaque point, l’agent approche la radio de l’étiquette ou scanne le code. Vert signifie fait."
+          },
+          {
+            "t": "Suivre et rapporter",
+            "d": "L’opérateur voit l’avancement en direct ; l’historique garde chaque passage."
+          }
+        ]
+      },
+      "spec": [
+        {
+          "k": "Points",
+          "v": "Étiquette NFC, QR code ou les deux"
+        },
+        {
+          "k": "Radios NFC",
+          "v": "Telox TE320, Eevin ET398"
+        },
+        {
+          "k": "Téléphones",
+          "v": "QR code ou lien"
+        },
+        {
+          "k": "Parcours",
+          "v": "Points ordonnés, attribués à une personne"
+        },
+        {
+          "k": "Trace",
+          "v": "Heure, personne, source"
+        },
+        {
+          "k": "Réseau",
+          "v": "En ligne"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quels appareils lisent les étiquettes NFC ?",
+          "a": "La lecture NFC est vérifiée sur les Telox TE320 et Eevin ET398 ; le comportement écran éteint dépend des réglages de l’appareil. Les autres modèles sont d’abord testés. Sur iPhone, un point est validé par QR code ou par lien."
+        },
+        {
+          "q": "Une ronde fonctionne-t-elle sans connexion ?",
+          "a": "Non. Les passages sont enregistrés en ligne."
+        },
+        {
+          "q": "Une étiquette NFC peut-elle être copiée ?",
+          "a": "Les étiquettes NFC standard peuvent être copiées par qui sait le faire, et PRIVOX ne revendique pas de protection contre le clonage. Chaque passage est enregistré avec l’heure, la personne et la source, et les parcours suivent l’ordre que vous définissez."
+        },
+        {
+          "q": "Faut-il des étiquettes spéciales ?",
+          "a": "Non. Les étiquettes NFC standard comme les NTAG215 conviennent, et les QR codes s’impriment depuis la console."
+        },
+        {
+          "q": "Guard Patrol est-il prêt pour des sites réels ?",
+          "a": "C’est une première version, vérifiée sur banc d’essai. Nous recommandons de commencer par un pilote sur votre site."
+        }
+      ]
+    },
+    "iot": {
+      "name": "IoT",
+      "tag": "Capteurs et alertes · pilote",
+      "short": "Capteurs LoRaWAN avec seuils, vue sur la carte et alarmes dans la console de l’opérateur.",
+      "points": [
+        "Température, humidité et mouvement",
+        "Seuils et alertes",
+        "Capteurs sur la carte"
+      ],
+      "title": "PRIVOX IoT",
+      "lead": "Lorsqu’une mesure sort de son seuil, les opérateurs voient une alarme dans la console. Les notifications sont vérifiées sur iPhone et Android.",
+      "features": [
+        {
+          "t": "Température et humidité",
+          "d": "Chambres froides, salles serveurs, stockage et locaux techniques, avec des seuils pour chaque capteur."
+        },
+        {
+          "t": "Détection de mouvement",
+          "d": "Détectez les mouvements là où il ne devrait y en avoir aucun."
+        },
+        {
+          "t": "Alarmes et notifications",
+          "d": "Une alarme ouvre un incident dans la console et est envoyée sur iPhone et Android. Elle peut être acquittée et se ferme d’elle-même lorsque les valeurs redeviennent normales."
+        },
+        {
+          "t": "Capteurs sur la carte",
+          "d": "Chaque capteur avec ses dernières valeurs et son niveau de batterie, à côté des personnes et des points de contrôle."
+        },
+        {
+          "t": "Longue portée, faible consommation",
+          "d": "LoRaWAN convient aux grands sites et aux capteurs sur piles. La portée dépend du bâtiment et de l’emplacement de la passerelle ; nous vérifions la couverture sur votre site lors d’un pilote."
+        },
+        {
+          "t": "Le matériel que vous choisissez",
+          "d": "Conçu pour des passerelles et capteurs LoRaWAN de différents fabricants. Testé avec Milesight UG63, EM300-TH, WS202 et des cartes Heltec ; les autres modèles sont d’abord testés."
+        }
+      ],
+      "diagram": {
+        "title": "De la mesure à la réaction",
+        "lead": "",
+        "nodes": [
+          {
+            "t": "Capteur",
+            "d": "Température, humidité ou mouvement."
+          },
+          {
+            "t": "Passerelle LoRaWAN",
+            "d": "Collecte les données sur longue portée."
+          },
+          {
+            "t": "PRIVOX",
+            "d": "Compare les valeurs à vos seuils."
+          },
+          {
+            "t": "Opérateurs",
+            "d": "Alarme dans la console, notifications sur téléphone."
+          }
+        ]
+      },
+      "roadmap": [
+        {
+          "t": "Capteurs de température, d’humidité et de mouvement avec alarmes sur seuils",
+          "s": "testing"
+        },
+        {
+          "t": "Capteurs sur la carte de l’opérateur",
+          "s": "testing"
+        },
+        {
+          "t": "Historique, graphiques et export CSV",
+          "s": "planned"
+        },
+        {
+          "t": "Avertissement quand un capteur ou une passerelle se tait",
+          "s": "planned"
+        },
+        {
+          "t": "Notifications Telegram pour les capteurs LoRaWAN",
+          "s": "planned"
+        },
+        {
+          "t": "Capteurs d’occupation de parking et intégration ChirpStack",
+          "s": "planned"
+        },
+        {
+          "t": "Analyses avancées",
+          "s": "planned"
+        }
+      ],
+      "spec": [
+        {
+          "k": "Radio",
+          "v": "LoRaWAN, EU868"
+        },
+        {
+          "k": "Passerelle testée",
+          "v": "Milesight UG63"
+        },
+        {
+          "k": "Capteurs testés",
+          "v": "EM300-TH, WS202"
+        },
+        {
+          "k": "Seuils",
+          "v": "Par capteur"
+        },
+        {
+          "k": "Alertes",
+          "v": "Console, iPhone, Android"
+        },
+        {
+          "k": "État",
+          "v": "En test sur du matériel réel"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quels capteurs fonctionnent ?",
+          "a": "Les Milesight EM300-TH (température et humidité) et WS202 (mouvement) sont testés avec une passerelle Milesight UG63. D’autres appareils LoRaWAN peuvent être ajoutés après test."
+        },
+        {
+          "q": "Combien de temps les capteurs tiennent-ils sur pile ?",
+          "a": "Cela dépend du modèle et de l’intervalle d’envoi. Nous ne donnons pas de chiffres avant la fin de nos essais de longue durée."
+        },
+        {
+          "q": "Quelle est la portée ?",
+          "a": "Elle dépend du site. Des essais de portée sont prévus, et nous publierons les résultats une fois vérifiés."
+        },
+        {
+          "q": "La surveillance IoT est-elle prête pour des sites réels ?",
+          "a": "La surveillance par capteurs est en test sur du matériel réel. Nous recommandons un pilote avec des critères de réussite convenus."
+        },
+        {
+          "q": "Les capteurs de parking sont-ils pris en charge ?",
+          "a": "Pas encore. Les capteurs d’occupation de parking figurent sur notre feuille de route."
+        }
+      ]
+    }
   },
-  "features": {
-    "badge": "Capacités principales",
-    "title": "Tout en une seule plateforme",
-    "subtitle": "Six capacités intégrées qui remplacent les outils fragmentés par une couche d'intelligence opérationnelle unifiée.",
-    "pttTitle": "Communication Push-To-Talk",
-    "pttDesc": "Réseaux PTT LTE et Wi-Fi privés pour une coordination vocale instantanée terrain-commandement.",
-    "sensorsTitle": "Intégration de capteurs intelligents",
-    "sensorsDesc": "Connectez capteurs environnementaux, de mouvement, climatiques et industriels dans un réseau de surveillance unifié.",
-    "gpsTitle": "Dispatch GPS",
-    "gpsDesc": "Suivi de position en temps réel et dispatch intelligent pour unités terrain et équipes mobiles.",
-    "alertsTitle": "Alertes en temps réel",
-    "alertsDesc": "Notifications multicanaux instantanées — push, vocales et tableau de bord — dès qu'un événement est détecté.",
-    "dashboardTitle": "Tableau de bord de dispatch",
-    "dashboardDesc": "Interface de commandement unifiée avec cartes en direct, chronologies d'événements et outils de coordination.",
-    "infraTitle": "Infrastructure privée",
-    "infraDesc": "Déployez sur vos propres serveurs ou cloud privé. Souveraineté totale des données, sans dépendances tierces."
+  "solutions": {
+    "badge": "Solutions",
+    "title": "Où voix, supervision, rondes et capteurs travaillent ensemble",
+    "lead": "Des scénarios types qui montrent à quoi la plateforme est destinée.",
+    "disclaimer": "Les illustrations sont conceptuelles. La vidéosurveillance, la commande de barrières, le contrôle d’accès et la régulation climatique qui peuvent y apparaître ne sont pas des fonctions de PRIVOX : PRIVOX assure la communication vocale, la régulation des opérations, le contrôle des rondes et les alarmes de capteurs.",
+    "items": [
+      {
+        "t": "Sociétés de sécurité",
+        "d": "Radios et téléphones pour les agents, rondes documentées, SOS et Man Down, et un opérateur qui voit tout le monde sur une carte.",
+        "m": "Communication · Supervision · Guard Patrol",
+        "b": [
+          "Les agents restent en contact par radio ou téléphone ; les alarmes SOS et Man Down parviennent à l’opérateur sur les appareils compatibles.",
+          "Le rapport pour le client montre qui a validé chaque point du parcours et quand.",
+          "Depuis son poste de supervision, l’opérateur localise les agents sur la carte et leur attribue des missions."
+        ]
+      },
+      {
+        "t": "Gestion de bâtiments",
+        "d": "Dans une seule console, l’opérateur voit les rondes des locaux techniques et les alertes d’écart de température et d’humidité. Les capteurs en sont au stade pilote.",
+        "m": "Communication · Guard Patrol · IoT",
+        "b": [
+          "Les techniciens sont joignables par appel de groupe, appel personnel ou message, où qu’ils soient dans le bâtiment.",
+          "Rondes des locaux techniques et des étages avec points de contrôle : chaque passage est consigné.",
+          "Les alarmes de capteurs, par exemple de température ou d’humidité, arrivent dans la même console."
+        ]
+      },
+      {
+        "t": "Hôtels et résidences",
+        "d": "Réception, étages et maintenance sur un même canal, tâches pour le personnel et surveillance des locaux techniques.",
+        "m": "Communication · Supervision · IoT",
+        "b": [
+          "Réception, service des étages et maintenance partagent un même canal, avec des appels privés si nécessaire.",
+          "Les tâches du personnel sont attribuées depuis la console et arrivent sur leur appareil.",
+          "Des capteurs de température dans les locaux techniques alertent la personne de service."
+        ]
+      },
+      {
+        "t": "Entrepôts et logistique",
+        "d": "Voix entre cour, quai et bureau, tâches à plusieurs points, positions du personnel.",
+        "m": "Communication · Supervision",
+        "b": [
+          "La voix entre cour, quai et bureau sur un grand site, par radio et téléphone.",
+          "Des tâches à plusieurs étapes attribuées depuis la console de l’opérateur.",
+          "Positions du personnel sur la carte et historique d’activité conservé pour une durée limitée."
+        ]
+      },
+      {
+        "t": "Sites industriels",
+        "d": "Voix fiable pour les équipes postées, rondes de sécurité aux points d’inspection et signaux d’état des équipements par capteurs.",
+        "m": "Communication · Guard Patrol · IoT",
+        "b": [
+          "Une communication radio fiable pour le travail posté ; des radios analogiques peuvent s’y joindre par la passerelle PRIVOX, en cours d’essai.",
+          "Rondes de sécurité à des points d’inspection avec NFC ou QR et trace de chaque passage.",
+          "Les alarmes de capteurs apparaissent dans la console de l’opérateur ; SOS et Man Down sur les appareils compatibles."
+        ]
+      },
+      {
+        "t": "Parkings",
+        "d": "Communication du personnel et rondes des zones dès aujourd’hui ; les capteurs d’occupation sont prévus.",
+        "m": "Communication · Guard Patrol",
+        "b": [
+          "Agents d’exploitation et sécurité restent en contact par la voix et les messages.",
+          "Rondes des niveaux et des accès avec points de contrôle NFC ou QR.",
+          "Les capteurs d’occupation sont prévus ; ils ne sont pas encore disponibles."
+        ]
+      },
+      {
+        "t": "Chambres froides",
+        "d": "Surveillance de température et d’humidité avec une alerte qui atteint la personne de permanence plutôt qu’un écran que personne ne regarde.",
+        "m": "IoT · Communication"
+      },
+      {
+        "t": "Agriculture",
+        "d": "Des capteurs pour de grandes surfaces, associés à la voix et aux positions des personnes qui y travaillent. La couverture est vérifiée sur votre site lors d’un pilote.",
+        "m": "IoT · Communication"
+      },
+      {
+        "t": "Sites isolés",
+        "d": "Sites sans personnel permanent, avec capteurs et rondes périodiques ; les alarmes sont montrées aux opérateurs. Une connexion réseau sur site est nécessaire.",
+        "m": "IoT · Guard Patrol · Supervision"
+      }
+    ],
+    "ctaTitle": "Vous avez votre propre scénario ?",
+    "ctaText": "Parlez-nous-en et nous vous dirons honnêtement si PRIVOX convient.",
+    "ctaBtn": "Parler de votre projet",
+    "benefitsTitle": "Ce que PRIVOX apporte",
+    "moreTitle": "Autres scénarios"
   },
-  "useCases": {
-    "badge": "Applications",
-    "title": "Applications concrètes",
-    "subtitle": "PRIVOX est déployé dans des secteurs où la conscience opérationnelle est critique.",
-    "securityTitle": "Surveillance de sécurité",
-    "securityDesc": "Protection du périmètre avec alertes d'intrusion instantanées, coordination PTT et dispatch d'incidents.",
-    "garageTitle": "Protection garage & eau",
-    "garageDesc": "Détection automatique des fuites d'eau, accès non autorisé et anomalies environnementales.",
-    "parkingTitle": "Parking intelligent",
-    "parkingDesc": "Cartographie d'occupation en direct avec indicateurs capteurs, alertes et tableau de bord de gestion.",
-    "industrialTitle": "Surveillance industrielle",
-    "industrialDesc": "Santé des équipements, paramètres de processus et surveillance d'événements de sécurité industriels.",
-    "agricultureTitle": "Agriculture & sites distants",
-    "agricultureDesc": "Capteurs LoRaWAN longue portée pour la surveillance sol, climat et actifs sur de vastes zones.",
-    "refrigerationTitle": "Réfrigération & climatisation",
-    "refrigerationDesc": "Surveillance critique température et humidité avec alertes automatiques pour chaîne du froid."
-  },
-  "pilots": {
-    "badge": "Projets en cours",
-    "title": "Projets pilotes",
-    "subtitle": "PRIVOX est déjà opérationnel. Ces déploiements en conditions réelles démontrent la plateforme.",
-    "climateTitle": "PRIVOX Climate",
-    "climateDesc": "Surveillance environnementale et de réfrigération avec alertes opérationnelles et analytique de tendances.",
-    "climateStatus": "Pilote",
-    "garageTitle": "PRIVOX Garage",
-    "garageDesc": "Surveillance eau, mouvement et installations pour espaces privés et techniques.",
-    "garageStatus": "Prototype",
-    "parkingTitle": "PRIVOX Parking",
-    "parkingDesc": "Occupation intelligente des parkings et coordination sur carte avec indicateurs capteurs.",
-    "parkingStatus": "Pilote",
-    "pttTitle": "PRIVOX PTT",
-    "pttDesc": "Communication Push-To-Talk privée LTE/Wi-Fi pour équipes opérationnelles terrain.",
-    "pttStatus": "En développement",
-    "statusPilot": "Pilote",
-    "statusProto": "Prototype",
-    "statusDev": "En développement",
-    "viewProject": "Voir les détails"
-  },
-  "tech": {
-    "badge": "Technologies",
-    "title": "Technologies connectées",
-    "subtitle": "PRIVOX s'intègre avec le matériel industriel standard et les protocoles de communication — sans dépendance fournisseur."
-  },
-  "dashboard": {
-    "badge": "Centre opérationnel",
-    "title": "Commandement & Contrôle",
-    "subtitle": "Le tableau de bord PRIVOX offre aux équipes opérationnelles une vue temps réel complète de l'activité terrain.",
-    "liveMap": "Carte en direct",
-    "alertFeed": "Flux d'alertes",
-    "units": "Unités actives",
-    "sensors": "Réseau de capteurs",
-    "comms": "Communications",
-    "alertWater": "Fuite d'eau détectée — Garage Secteur A",
-    "alertTemp": "Température élevée — Stockage froid",
-    "alertPtt": "Groupe PTT actif — Sécurité",
-    "alertLora": "Capteur LoRaWAN en ligne — Parking B",
-    "mapLabel": "Zone opérationnelle",
-    "online": "EN LIGNE",
-    "tracking": "SUIVI",
-    "statusRadiosLabel": "Radios en ligne",
-    "statusSensorsLabel": "Capteurs actifs",
-    "statusAlertsLabel": "Alertes aujourd'hui",
-    "statusGatewaysLabel": "Passerelles",
-    "statusRadiosVal": "12 / 12",
-    "statusSensorsVal": "48",
-    "statusAlertsVal": "156",
-    "statusGatewaysVal": "4 / 4"
-  },
-  "why": {
-    "badge": "L'avantage PRIVOX",
-    "title": "Pourquoi PRIVOX",
-    "description": "Au lieu de gérer des radios, systèmes d'alarme, traceurs GPS et logiciels de surveillance séparés, PRIVOX unifie tout dans une plateforme opérationnelle intelligente.",
-    "traditionalLabel": "Approche traditionnelle",
-    "privoxLabel": "Plateforme PRIVOX",
-    "t1": "Systèmes radio séparés",
-    "t2": "Panneaux d'alarme autonomes",
-    "t3": "Logiciel GPS indépendant",
-    "t4": "Tableaux de bord capteurs déconnectés",
-    "t5": "Rapports d'incidents manuels",
-    "p1": "Réseau voix et données unifié",
-    "p2": "Traitement intelligent des événements",
-    "p3": "Dispatch GPS intégré",
-    "p4": "Surveillance capteurs en temps réel",
-    "p5": "Acheminement automatique des alertes"
+  "devices": {
+    "badge": "Équipements",
+    "title": "Équipements compatibles",
+    "lead": "Ce que nous avons testé avec PRIVOX. La liste s’allonge au fil des essais.",
+    "disclaimer": "« Testé » signifie que nous avons nous-mêmes essayé l’élément avec PRIVOX. Ce n’est pas une certification, et les fabricants ne sont pas nos partenaires. Les noms appartiennent à leurs propriétaires et servent uniquement à identifier les équipements.",
+    "groups": [
+      {
+        "t": "Radios",
+        "items": [
+          {
+            "n": "Inrico T320",
+            "note": "Radio Android PoC. Voix, SOS et pointage d’arrivée. Pas de NFC.",
+            "s": "tested"
+          },
+          {
+            "n": "Eevin ET398",
+            "note": "Radio PoC Android. Voix et rondes NFC vérifiées ; le comportement écran éteint dépend des réglages de l’appareil.",
+            "s": "tested"
+          },
+          {
+            "n": "Telox TE320",
+            "note": "Radio PoC Android. Voix et rondes NFC vérifiées ; le comportement écran éteint dépend des réglages de l’appareil. SOS disponible par le menu.",
+            "s": "tested"
+          },
+          {
+            "n": "IP810 (radio Android PoC)",
+            "note": "Fonctionne avec PRIVOX. Fonctionnement prolongé et NFC pas encore vérifiés.",
+            "s": "partial"
+          }
+        ]
+      },
+      {
+        "t": "Smartphones et web",
+        "items": [
+          {
+            "n": "Téléphones Android",
+            "note": "Application PRIVOX pour Android.",
+            "s": "tested"
+          },
+          {
+            "n": "iPhone",
+            "note": "Application PRIVOX via TestFlight. Un appel entrant sonne sur un téléphone verrouillé. Les points sont confirmés par QR code ou lien ; l’identifiant de l’étiquette NFC n’est pas lu.",
+            "s": "tested"
+          },
+          {
+            "n": "Console web",
+            "note": "Navigateur sur ordinateur, pour utilisateurs et opérateurs.",
+            "s": "tested"
+          }
+        ]
+      },
+      {
+        "t": "Étiquettes NFC et QR",
+        "items": [
+          {
+            "n": "Étiquettes NTAG215",
+            "note": "Utilisées lors des essais. Les étiquettes standard peuvent être copiées : elles ne prouvent donc pas la présence à elles seules.",
+            "s": "tested"
+          },
+          {
+            "n": "QR codes",
+            "note": "Imprimés depuis la console pour chaque point de contrôle.",
+            "s": "tested"
+          }
+        ]
+      },
+      {
+        "t": "Passerelles et capteurs LoRaWAN",
+        "items": [
+          {
+            "n": "Passerelle Milesight UG63",
+            "note": "EU868, testée avec son serveur réseau intégré.",
+            "s": "tested"
+          },
+          {
+            "n": "Milesight EM300-TH",
+            "note": "Température et humidité, alarmes sur seuils testées.",
+            "s": "tested"
+          },
+          {
+            "n": "Milesight WS202",
+            "note": "Mouvement oui/non, alarme testée.",
+            "s": "tested"
+          },
+          {
+            "n": "Cartes Heltec LoRaWAN",
+            "note": "Transmission des données testée sur banc d’essai.",
+            "s": "partial"
+          },
+          {
+            "n": "Autres passerelles et capteurs",
+            "note": "Via un serveur réseau LoRaWAN ; chaque modèle est d’abord testé.",
+            "s": "planned"
+          }
+        ]
+      },
+      {
+        "t": "Radios analogiques",
+        "items": [
+          {
+            "n": "Passerelle PRIVOX pour radios analogiques",
+            "note": "Module d’interface PRIVOX qui relie l’audio et la ligne PTT d’une radio analogique ordinaire à un groupe PRIVOX.",
+            "s": "testing"
+          }
+        ]
+      }
+    ],
+    "ctaTitle": "Vous utilisez un autre matériel ?",
+    "ctaText": "Indiquez-nous les modèles. Nous vous dirons ce que nous avons testé et ce qu’il faudrait tester.",
+    "ctaBtn": "Poser une question sur l’intégration"
   },
   "contact": {
-    "badge": "Commencer",
-    "title": "Demander une démonstration",
-    "subtitle": "Découvrez PRIVOX en action. Notre équipe vous guidera à travers un déploiement en direct adapté à votre environnement.",
-    "namePlaceholder": "Votre nom",
-    "companyPlaceholder": "Entreprise / Organisation",
-    "emailPlaceholder": "Adresse email",
-    "messagePlaceholder": "Parlez-nous de votre environnement opérationnel...",
-    "sendBtn": "Envoyer la demande",
-    "demoBtn": "Planifier une démo",
-    "info1": "Réponse sous 24 heures",
-    "info2": "Sans engagement",
-    "info3": "Démo personnalisée"
+    "badge": "Contact",
+    "title": "Parlez-nous de votre projet",
+    "lead": "Posez une question, demandez une démonstration ou proposez une collaboration. Nous reviendrons vers vous.",
+    "name": "Nom",
+    "company": "Société (facultatif)",
+    "email": "E-mail pour la réponse",
+    "topic": "Objet",
+    "topics": {
+      "general": "Question générale",
+      "demo": "Demande de démonstration",
+      "pilot": "Projet pilote",
+      "partnership": "Collaboration",
+      "integration": "Intégration d’équipements",
+      "other": "Autre"
+    },
+    "message": "Message",
+    "messageHint": "Décrivez votre site, votre équipe et ce que vous devez contrôler.",
+    "consent": "J’accepte que PRIVOX utilise ces informations pour répondre à mon message. Voir",
+    "privacyLink": "comment les données sont traitées",
+    "send": "Envoyer le message",
+    "sending": "Envoi…",
+    "success": "Merci. Votre message a été envoyé, nous répondrons à l’adresse indiquée.",
+    "errorGeneric": "Le message n’a pas pu être envoyé. Veuillez réessayer plus tard.",
+    "errorValidation": "Veuillez vérifier les champs signalés.",
+    "errorRate": "Trop de tentatives. Veuillez réessayer plus tard.",
+    "required": "Ce champ est obligatoire",
+    "invalidEmail": "Saisissez une adresse e-mail valide",
+    "tooShort": "Merci d’en écrire un peu plus",
+    "needConsent": "Le consentement est nécessaire pour envoyer le message",
+    "testMode": "Mode test : les messages ne sont pas livrés.",
+    "nextTitle": "Et ensuite",
+    "next": [
+      "Nous lisons votre message.",
+      "Nous répondons à l’adresse e-mail que vous indiquez.",
+      "Si cela convient, nous convenons d’une démonstration."
+    ],
+    "disabledTitle": "Le formulaire de contact est en préparation",
+    "disabledText": "Nous finalisons l’information sur la protection des données avant d’accepter des messages via le site. En attendant, vous pouvez consulter la démo en ligne.",
+    "demoBtn": "Ouvrir la démo",
+    "disabledLead": "L’envoi de messages par le site n’est pas encore ouvert.",
+    "testDone": "Test terminé. Aucun e-mail n’a été envoyé.",
+    "confirmAgain": "Vérifiez vos informations puis appuyez de nouveau sur Envoyer."
+  },
+  "privacy": {
+    "title": "Confidentialité du formulaire de contact",
+    "intro": "Cette page décrit comment sont traités les messages envoyés via le formulaire de contact.",
+    "dataTitle": "Ce que nous collectons",
+    "data": "Votre nom, éventuellement votre société, votre adresse e-mail, l’objet et le texte du message que vous saisissez dans le formulaire.",
+    "useTitle": "Ce que nous en faisons",
+    "use": "Uniquement répondre à votre message concernant PRIVOX, une démonstration ou une collaboration. Les données ne servent pas à la publicité et ne sont pas vendues.",
+    "pendingTitle": "Responsable de traitement et notice complète",
+    "pending": "PRIVOX est en préparation et n’est pas encore une société immatriculée. Le responsable de traitement, la durée de conservation, vos droits et le contact pour les demandes relatives aux données seront publiés ici avant l’ouverture du formulaire au public."
   },
   "footer": {
-    "description": "Plateforme unifiée de communication vocale, capteurs et dispatch pour environnements opérationnels modernes.",
+    "description": "Communication professionnelle et pilotage opérationnel : voix, supervision, contrôle de rondes et IoT dans une seule plateforme.",
     "platform": "Plateforme",
-    "company": "Entreprise",
-    "linksFeatures": "Fonctionnalités",
-    "linksUseCases": "Applications",
-    "linksPilots": "Projets pilotes",
-    "linksTech": "Technologies",
-    "linksAbout": "À propos",
-    "linksContact": "Contact",
-    "linksPrivacy": "Politique de confidentialité",
-    "copyright": "© 2025 PRIVOX. Tous droits réservés.",
-    "tagline": "Plateforme d'intelligence opérationnelle",
-    "linksDemo": "Démo en ligne",
-    "linksApp": "Ouvrir l'application"
+    "resources": "Ressources",
+    "privacy": "Confidentialité",
+    "presentation": "Présentation pour entreprises",
+    "gateway": "Passerelle pour radios analogiques",
+    "copyright": "© 2026 PRIVOX",
+    "note": "Les états des produits sur ce site décrivent l’état réel du développement."
+  },
+  "alt": {
+    "hero": "Écosystème PRIVOX : radio, console de l’opérateur, smartphone, étiquette NFC et QR code, passerelle pour radios analogiques et capteur IoT",
+    "communication": "Radio et smartphone avec PRIVOX (illustration conceptuelle)",
+    "dispatch": "Poste de supervision avec la carte PRIVOX (illustration conceptuelle)",
+    "patrol": "Agent de sécurité lisant une étiquette NFC avec une radio (illustration conceptuelle)",
+    "iot": "Passerelle LoRaWAN et capteurs (illustration conceptuelle)",
+    "shotRadio": "PRIVOX sur une radio professionnelle",
+    "shotPhone": "PRIVOX sur un smartphone",
+    "shotTasks": "Une mission à plusieurs étapes dans PRIVOX",
+    "shotMap": "Carte de l’opérateur PRIVOX",
+    "shotPatrol": "Points de contrôle PRIVOX avec étiquette NFC et historique des passages",
+    "ecosystem": "Écosystème PRIVOX"
   }
 }
