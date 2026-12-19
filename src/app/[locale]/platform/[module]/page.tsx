@@ -73,8 +73,8 @@ export default async function ModulePage({ params }: P) {
         <div className="absolute inset-0 grid-bg opacity-50 pointer-events-none" aria-hidden="true" />
         <div className="relative max-w-7xl mx-auto grid grid-cols-1 gap-10 lg:grid-cols-2 lg:items-center">
           <div className="min-w-0">
-            <span className="text-xs font-semibold tracking-widest uppercase" style={{ color: mod.color }}>{t(`${k}.tag`)}</span>
-            <h1 className="mt-3 text-3xl sm:text-4xl md:text-5xl font-bold text-white">{t(`${k}.title`)}</h1>
+            {k === 'iot' && <span className="inline-block mb-3 rounded-full border border-white/20 px-2.5 py-0.5 text-xs font-medium text-slate-200">{t('iot.status')}</span>}
+            <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white">{t(`${k}.title`)}</h1>
             <p className="mt-4 text-lg text-slate-300 leading-relaxed">{t(`${k}.lead`)}</p>
             <div className="mt-6"><Button href={`/${locale}/contact`}>{c('ctaProject')}</Button></div>
           </div>

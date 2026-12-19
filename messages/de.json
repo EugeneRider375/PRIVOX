@@ -238,7 +238,6 @@
   "modules": {
     "communication": {
       "name": "Communication",
-      "tag": "Sprachkommunikation",
       "short": "Gruppen- und Einzelanrufe auf Funkgeräten, Smartphones und im Web.",
       "points": [
         "Gruppen-PTT und Einzelanrufe",
@@ -350,7 +349,6 @@
     },
     "dispatch": {
       "name": "Dispatch",
-      "tag": "Operative Steuerung",
       "short": "Eine Karte und eine Konsole für Personen, Alarme, Aufgaben und Berichte.",
       "points": [
         "Live-Karte der Personen und Geräte",
@@ -458,7 +456,6 @@
     },
     "patrol": {
       "name": "Guard Patrol",
-      "tag": "Rundgangskontrolle",
       "short": "NFC- und QR-Kontrollpunkte, Routen und ein Eintrag zu jedem Besuch.",
       "points": [
         "NFC- und QR-Kontrollpunkte",
@@ -566,7 +563,6 @@
     },
     "iot": {
       "name": "IoT",
-      "tag": "Sensoren und Alarme · Pilot",
       "short": "LoRaWAN-Sensoren mit Schwellwerten, Kartenansicht und Alarmen in der Leitstellen-Konsole.",
       "points": [
         "Temperatur, Feuchte und Bewegung",
@@ -700,7 +696,8 @@
           "q": "Werden Parkplatzsensoren unterstützt?",
           "a": "Noch nicht. Parkplatz-Belegungssensoren stehen auf unserer Roadmap."
         }
-      ]
+      ],
+      "status": "Pilot"
     }
   },
   "solutions": {

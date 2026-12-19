@@ -238,7 +238,6 @@
   "modules": {
     "communication": {
       "name": "Communication",
-      "tag": "Communication vocale",
       "short": "Appels de groupe et individuels sur radios, smartphones et web.",
       "points": [
         "Push-to-talk de groupe et appels individuels",
@@ -350,7 +349,6 @@
     },
     "dispatch": {
       "name": "Dispatch",
-      "tag": "Supervision opérationnelle",
       "short": "Une carte et une console pour les personnes, alarmes, tâches et rapports.",
       "points": [
         "Carte en direct des personnes et appareils",
@@ -458,7 +456,6 @@
     },
     "patrol": {
       "name": "Guard Patrol",
-      "tag": "Contrôle de rondes",
       "short": "Points de contrôle NFC et QR, parcours et trace de chaque passage.",
       "points": [
         "Points de contrôle NFC et QR",
@@ -566,7 +563,6 @@
     },
     "iot": {
       "name": "IoT",
-      "tag": "Capteurs et alertes · pilote",
       "short": "Capteurs LoRaWAN avec seuils, vue sur la carte et alarmes dans la console de l’opérateur.",
       "points": [
         "Température, humidité et mouvement",
@@ -700,7 +696,8 @@
           "q": "Les capteurs de parking sont-ils pris en charge ?",
           "a": "Pas encore. Les capteurs d’occupation de parking figurent sur notre feuille de route."
         }
-      ]
+      ],
+      "status": "Pilote"
     }
   },
   "solutions": {

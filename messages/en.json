@@ -238,7 +238,6 @@
   "modules": {
     "communication": {
       "name": "Communication",
-      "tag": "Voice communication",
       "short": "Group and personal calls on radios, smartphones and the web.",
       "points": [
         "Group push-to-talk and personal calls",
@@ -350,7 +349,6 @@
     },
     "dispatch": {
       "name": "Dispatch",
-      "tag": "Operational control",
       "short": "One map and one console for people, alarms, tasks and reports.",
       "points": [
         "Live map of people and devices",
@@ -458,7 +456,6 @@
     },
     "patrol": {
       "name": "Guard Patrol",
-      "tag": "Patrol control",
       "short": "NFC and QR checkpoints, routes and a record of every visit.",
       "points": [
         "NFC and QR checkpoints",
@@ -566,7 +563,6 @@
     },
     "iot": {
       "name": "IoT",
-      "tag": "Sensors and alerts · pilot",
       "short": "LoRaWAN sensors with thresholds, a map view and alarms in the dispatcher console.",
       "points": [
         "Temperature, humidity and motion",
@@ -700,7 +696,8 @@
           "q": "Do you support parking sensors?",
           "a": "Not yet. Parking occupancy sensors are on our roadmap."
         }
-      ]
+      ],
+      "status": "Pilot"
     }
   },
   "solutions": {
