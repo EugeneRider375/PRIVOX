@@ -68,16 +68,11 @@
     "specsTitle": "Auf einen Blick",
     "roadmapTitle": "Was verfügbar ist und was kommt",
     "statusLegend": "Wir zeigen den tatsächlichen Stand jeder Funktion.",
-    "shotNote": "Screenshot der Oberfläche, Testdaten.",
     "ctaProject": "Projekt besprechen",
-    "illustrationNote": "Konzeptillustration. Die Bildschirme zeigen die echte PRIVOX-Oberfläche (Testdaten).",
-    "inProductTitle": "Im Produkt",
-    "inProductNote": "Screenshots der echten PRIVOX-Oberfläche mit Testdaten.",
-    "illustrationOnly": "Konzeptillustration, keine Fotografie eines bestimmten Gerätemodells."
+    "inProductTitle": "Im Produkt"
   },
   "home": {
     "hero": {
-      "badge": "PRIVOX-Plattform",
       "title": "Professionelle Kommunikation und operative Steuerung",
       "subtitle": "PRIVOX vereint Sprachkommunikation, Leitstelle, Rundgangskontrolle und IoT-Überwachung in einer Plattform.",
       "ctaProject": "Projekt besprechen",
@@ -93,12 +88,10 @@
       "gateway": "Gateway für Analogfunk"
     },
     "modules": {
-      "badge": "Eine Plattform, vier Module",
       "title": "Alles, was Ihre Teams und Ihr Standort brauchen",
       "lead": "Die Leitstelle sieht das Team auf der Karte, erreicht Mitarbeitende per Funkgerät oder Smartphone, vergibt Aufgaben und verfolgt deren Erledigung in einem Fenster."
     },
     "capabilities": {
-      "badge": "Funktionen",
       "title": "Vom ersten Anruf bis zum Abschlussbericht",
       "items": [
         {
@@ -186,7 +179,6 @@
       }
     ],
     "flow": {
-      "badge": "So funktioniert es",
       "title": "Vom Einsatzort zur Leitstelle und zurück",
       "nodes": [
         {
@@ -204,7 +196,6 @@
       ]
     },
     "solutions": {
-      "badge": "Lösungen",
       "title": "Für Standorte im Dauerbetrieb",
       "lead": "Sicherheit, Gebäude, Hotels, Logistik, Industrie, Parkplätze, Kühlräume, Landwirtschaft und abgelegene Standorte.",
       "cta": "Alle Lösungen"
@@ -713,7 +704,6 @@
     }
   },
   "solutions": {
-    "badge": "Lösungen",
     "title": "Wo Sprechfunk, Leitstelle, Rundgänge und Sensoren zusammenwirken",
     "lead": "Typische Szenarien, die zeigen, wofür die Plattform gebaut ist.",
     "disclaimer": "Die Illustrationen sind konzeptionell. Videoüberwachung, Schrankensteuerung, Zutrittskontrolle und Gebäudeklimatisierung, die darin zu sehen sein können, sind keine PRIVOX-Funktionen: PRIVOX bietet Sprechfunk, Leitstelle, Rundgangskontrolle und Sensoralarme.",
@@ -801,7 +791,6 @@
     "moreTitle": "Weitere Szenarien"
   },
   "devices": {
-    "badge": "Geräte",
     "title": "Kompatible Geräte",
     "lead": "Was wir mit PRIVOX getestet haben. Die Liste wächst mit weiteren Tests.",
     "disclaimer": "„Getestet“ heißt, dass wir das Gerät selbst mit PRIVOX ausprobiert haben. Das ist kein Zertifikat, und die Hersteller sind nicht unsere Partner. Namen gehören ihren Inhabern und dienen nur der Bezeichnung der Geräte.",
@@ -912,7 +901,6 @@
     "ctaBtn": "Zur Integration fragen"
   },
   "contact": {
-    "badge": "Kontakt",
     "title": "Erzählen Sie uns von Ihrem Projekt",
     "lead": "Stellen Sie eine Frage, fragen Sie eine Vorführung an oder schlagen Sie eine Zusammenarbeit vor. Wir melden uns bei Ihnen.",
     "name": "Name",

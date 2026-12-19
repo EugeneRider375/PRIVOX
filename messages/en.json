@@ -68,16 +68,11 @@
     "specsTitle": "At a glance",
     "roadmapTitle": "What is available and what is coming",
     "statusLegend": "We show the real state of each capability.",
-    "shotNote": "Interface screenshot, test data.",
     "ctaProject": "Discuss your project",
-    "illustrationNote": "Concept illustration. Screens show the real PRIVOX interface (test data).",
-    "inProductTitle": "In the product",
-    "inProductNote": "These are screenshots of the real PRIVOX interface with test data.",
-    "illustrationOnly": "Concept illustration, not a photograph of a specific device model."
+    "inProductTitle": "In the product"
   },
   "home": {
     "hero": {
-      "badge": "PRIVOX platform",
       "title": "Professional communication and operational control",
       "subtitle": "PRIVOX brings voice communication, dispatch, patrol control and IoT monitoring together in a single platform.",
       "ctaProject": "Discuss your project",
@@ -93,12 +88,10 @@
       "gateway": "Analog radio gateway"
     },
     "modules": {
-      "badge": "One platform, four modules",
       "title": "Everything your teams and your site need",
       "lead": "The dispatcher sees the team on the map, contacts an employee by radio or smartphone, assigns a task and follows its completion in one window."
     },
     "capabilities": {
-      "badge": "Capabilities",
       "title": "From the first call to the final report",
       "items": [
         {
@@ -186,7 +179,6 @@
       }
     ],
     "flow": {
-      "badge": "How it works",
       "title": "From the field to the dispatcher and back",
       "nodes": [
         {
@@ -204,7 +196,6 @@
       ]
     },
     "solutions": {
-      "badge": "Solutions",
       "title": "Built for round-the-clock operations",
       "lead": "Security, buildings, hotels, logistics, industry, parking, cold rooms, farms and remote sites.",
       "cta": "All solutions"
@@ -713,7 +704,6 @@
     }
   },
   "solutions": {
-    "badge": "Solutions",
     "title": "Where voice, dispatch, patrol and sensors work together",
     "lead": "Typical scenarios that show what the platform is built for.",
     "disclaimer": "Illustrations are conceptual. Video surveillance, barrier control, access control and building climate control that may appear in them are not PRIVOX functions: PRIVOX provides voice communication, dispatch, patrol control and sensor alarms.",
@@ -801,7 +791,6 @@
     "moreTitle": "More scenarios"
   },
   "devices": {
-    "badge": "Equipment",
     "title": "Compatible equipment",
     "lead": "What we have tested with PRIVOX. The list grows as we test more.",
     "disclaimer": "“Tested” means we tried the item ourselves with PRIVOX. It is not a certificate, and manufacturers are not our partners. Product names belong to their owners and are used only to identify equipment.",
@@ -912,7 +901,6 @@
     "ctaBtn": "Ask about integration"
   },
   "contact": {
-    "badge": "Contact",
     "title": "Tell us about your project",
     "lead": "Ask a question, request a demonstration, or propose a collaboration. We will get back to you.",
     "name": "Name",

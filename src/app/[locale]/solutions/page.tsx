@@ -23,7 +23,7 @@ export default async function SolutionsPage() {
   return (
     <>
       <Section>
-        <Heading as="h1" badge={t('badge')} title={t('title')} lead={t('lead')} />
+        <Heading as="h1" title={t('title')} lead={t('lead')} />
         <div className="space-y-14 sm:space-y-20">
           {featured.map((i, n) => {
             const mods = i.m.split(' · ');
@@ -38,7 +38,7 @@ export default async function SolutionsPage() {
                 <div className="min-w-0">
                   <h2 className="text-2xl sm:text-3xl font-bold text-white">{i.t}</h2>
                   <p className="mt-3 text-slate-300 leading-relaxed">{i.d}</p>
-                  <p className="mt-5 text-xs font-semibold uppercase tracking-widest text-cyan-400">{t('benefitsTitle')}</p>
+                  <p className="mt-5 text-sm font-semibold text-white">{t('benefitsTitle')}</p>
                   <ul className="mt-3 space-y-2.5 text-sm text-slate-200">
                     {i.b?.map((b) => <li key={b} className="flex gap-2.5"><Check size={16} className="mt-0.5 shrink-0 text-cyan-400" aria-hidden="true" />{b}</li>)}
                   </ul>

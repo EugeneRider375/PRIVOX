@@ -17,7 +17,7 @@ export default async function ContactPage() {
     <Section>
       <div className="grid grid-cols-1 gap-10 lg:grid-cols-3">
         <div className="lg:col-span-2 min-w-0">
-        <Heading as="h1" badge={t('badge')} title={t('title')} lead={CONTACT_ENABLED ? t('lead') : t('disabledLead')} />
+        <Heading as="h1" title={t('title')} lead={CONTACT_ENABLED ? t('lead') : t('disabledLead')} />
         {CONTACT_ENABLED ? (
           <Suspense fallback={null}><ContactForm /></Suspense>
         ) : (

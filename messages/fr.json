@@ -68,16 +68,11 @@
     "specsTitle": "En bref",
     "roadmapTitle": "Ce qui est disponible et ce qui arrive",
     "statusLegend": "Nous indiquons l’état réel de chaque fonction.",
-    "shotNote": "Capture d’écran de l’interface, données de test.",
     "ctaProject": "Parler de votre projet",
-    "illustrationNote": "Illustration conceptuelle. Les écrans montrent la vraie interface PRIVOX (données de test).",
-    "inProductTitle": "Dans le produit",
-    "inProductNote": "Captures d’écran de la vraie interface PRIVOX avec des données de test.",
-    "illustrationOnly": "Illustration conceptuelle, et non la photographie d’un modèle d’appareil précis."
+    "inProductTitle": "Dans le produit"
   },
   "home": {
     "hero": {
-      "badge": "Plateforme PRIVOX",
       "title": "Communication professionnelle et pilotage opérationnel",
       "subtitle": "PRIVOX réunit communication vocale, supervision, contrôle de rondes et surveillance IoT dans une seule plateforme.",
       "ctaProject": "Parler de votre projet",
@@ -93,12 +88,10 @@
       "gateway": "Passerelle radios analogiques"
     },
     "modules": {
-      "badge": "Une plateforme, quatre modules",
       "title": "Tout ce dont vos équipes et votre site ont besoin",
       "lead": "L’opérateur voit l’équipe sur la carte, joint un collaborateur par radio ou smartphone, attribue une mission et suit son exécution dans une seule fenêtre."
     },
     "capabilities": {
-      "badge": "Fonctions",
       "title": "Du premier appel au rapport final",
       "items": [
         {
@@ -186,7 +179,6 @@
       }
     ],
     "flow": {
-      "badge": "Fonctionnement",
       "title": "Du terrain au poste de supervision, et retour",
       "nodes": [
         {
@@ -204,7 +196,6 @@
       ]
     },
     "solutions": {
-      "badge": "Solutions",
       "title": "Pour les sites en activité continue",
       "lead": "Sécurité, bâtiments, hôtels, logistique, industrie, parkings, chambres froides, exploitations agricoles et sites isolés.",
       "cta": "Toutes les solutions"
@@ -713,7 +704,6 @@
     }
   },
   "solutions": {
-    "badge": "Solutions",
     "title": "Où voix, supervision, rondes et capteurs travaillent ensemble",
     "lead": "Des scénarios types qui montrent à quoi la plateforme est destinée.",
     "disclaimer": "Les illustrations sont conceptuelles. La vidéosurveillance, la commande de barrières, le contrôle d’accès et la régulation climatique qui peuvent y apparaître ne sont pas des fonctions de PRIVOX : PRIVOX assure la communication vocale, la régulation des opérations, le contrôle des rondes et les alarmes de capteurs.",
@@ -801,7 +791,6 @@
     "moreTitle": "Autres scénarios"
   },
   "devices": {
-    "badge": "Équipements",
     "title": "Équipements compatibles",
     "lead": "Ce que nous avons testé avec PRIVOX. La liste s’allonge au fil des essais.",
     "disclaimer": "« Testé » signifie que nous avons nous-mêmes essayé l’élément avec PRIVOX. Ce n’est pas une certification, et les fabricants ne sont pas nos partenaires. Les noms appartiennent à leurs propriétaires et servent uniquement à identifier les équipements.",
@@ -912,7 +901,6 @@
     "ctaBtn": "Poser une question sur l’intégration"
   },
   "contact": {
-    "badge": "Contact",
     "title": "Parlez-nous de votre projet",
     "lead": "Posez une question, demandez une démonstration ou proposez une collaboration. Nous reviendrons vers vous.",
     "name": "Nom",

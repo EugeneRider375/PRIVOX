@@ -15,7 +15,7 @@ export default async function DevicesPage() {
   return (
     <>
       <Section>
-        <Heading as="h1" badge={t('badge')} title={t('title')} lead={t('lead')} />
+        <Heading as="h1" title={t('title')} lead={t('lead')} />
         <div className="space-y-10">
           {groups.map((g) => (
             <div key={g.t}>

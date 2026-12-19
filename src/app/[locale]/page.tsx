@@ -48,8 +48,7 @@ export default async function HomePage() {
         <div className="absolute inset-x-0 top-0 h-96 bg-hero-gradient pointer-events-none" aria-hidden="true" />
         <div className="relative max-w-7xl mx-auto">
           <div className="max-w-4xl mx-auto text-center">
-            <p className="text-xs font-semibold tracking-widest uppercase text-cyan-400">{t('hero.badge')}</p>
-            <h1 className="mt-3 text-3xl sm:text-4xl md:text-5xl font-bold leading-tight text-white">{t('hero.title')}</h1>
+            <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold leading-tight text-white">{t('hero.title')}</h1>
             <p className="mt-4 text-lg text-slate-300 leading-relaxed">{t('hero.subtitle')}</p>
             <div className="mt-7 flex flex-wrap justify-center gap-3">
               <Button href={`${base}/contact`}>{t('hero.ctaProject')}</Button>
@@ -63,7 +62,7 @@ export default async function HomePage() {
 
       {/* Modules */}
       <Section id="modules" tone="alt">
-        <Heading badge={t('modules.badge')} title={t('modules.title')} lead={t('modules.lead')} />
+        <Heading title={t('modules.title')} lead={t('modules.lead')} />
         <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-4">
           {MODULES.map((x) => <ModuleCard key={x.key} moduleKey={x.key} />)}
         </div>
@@ -91,7 +90,7 @@ export default async function HomePage() {
 
       {/* Capabilities: open grid, no boxes */}
       <Section tone="alt">
-        <Heading badge={t('capabilities.badge')} title={t('capabilities.title')} />
+        <Heading title={t('capabilities.title')} />
         <div className="grid grid-cols-1 gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
           {caps.map((c, i) => {
             const Icon = CAP_ICONS[i];
@@ -107,14 +106,14 @@ export default async function HomePage() {
 
       {/* How it works */}
       <Section>
-        <Heading badge={t('flow.badge')} title={t('flow.title')} center />
+        <Heading title={t('flow.title')} center />
         <FlowRow nodes={flow} icons={[Cpu, Server, Headphones]} />
       </Section>
 
       {/* Solutions */}
       <Section tone="alt">
         <div className="flex flex-wrap items-end justify-between gap-4">
-          <Heading badge={t('solutions.badge')} title={t('solutions.title')} lead={t('solutions.lead')} />
+          <Heading title={t('solutions.title')} lead={t('solutions.lead')} />
           <div className="mb-10"><Button href={`${base}/solutions`} variant="secondary">{t('solutions.cta')}</Button></div>
         </div>
         <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">

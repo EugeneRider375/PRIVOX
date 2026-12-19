@@ -78,7 +78,7 @@ export default async function ModulePage({ params }: P) {
             <p className="mt-4 text-lg text-slate-300 leading-relaxed">{t(`${k}.lead`)}</p>
             <div className="mt-6"><Button href={`/${locale}/contact`}>{c('ctaProject')}</Button></div>
           </div>
-          <div className="min-w-0"><Illustration name={ILL[k]} alt={a(ILL[k])} priority caption={c(k === 'communication' || k === 'dispatch' ? 'illustrationNote' : 'illustrationOnly')} /></div>
+          <div className="min-w-0"><Illustration name={ILL[k]} alt={a(ILL[k])} priority /></div>
         </div>
       </section>
 
@@ -98,7 +98,7 @@ export default async function ModulePage({ params }: P) {
 
       {Product({ k, a }) && (
         <Section>
-          <Heading title={c('inProductTitle')} lead={c('inProductNote')} center />
+          <Heading title={c('inProductTitle')} center />
           <Product k={k} a={a} />
         </Section>
       )}

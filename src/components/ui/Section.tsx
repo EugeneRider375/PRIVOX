@@ -6,10 +6,9 @@ export function Section({ children, id, tone }: { children: React.ReactNode; id?
   );
 }
 
-export function Heading({ badge, title, lead, center, as: Tag = 'h2' }: { badge?: string; title: string; lead?: string; center?: boolean; as?: 'h1' | 'h2' }) {
+export function Heading({ title, lead, center, as: Tag = 'h2' }: { title: string; lead?: string; center?: boolean; as?: 'h1' | 'h2' }) {
   return (
     <div className={`mb-8 max-w-3xl ${center ? 'mx-auto text-center' : ''}`}>
-      {badge && <p className="text-xs font-semibold tracking-widest uppercase text-cyan-400 mb-3">{badge}</p>}
       <Tag className="text-2xl sm:text-4xl font-bold text-white leading-tight">{title}</Tag>
       {lead && <p className="mt-4 text-base sm:text-lg text-slate-300 leading-relaxed">{lead}</p>}
     </div>
